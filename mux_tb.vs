@@ -24,23 +24,40 @@ module mux_tb;
         // Wait 100 ns for global reset to finish
         #100;
 
-        // Add stimulus here
+        // Run the test stimulus
         test_mux();
     end
 
     task test_mux();
         integer i;
-        for (i = 0; i < 8; i = i + 1) begin
-            sel = i;
-            in = i;
-            #10;  // Wait for 10 ns
-            $display("sel = %b, in = %b, out = %b", sel, in, out);
-            if (out !== i) begin
-                $error("Test failed at sel = %b, in = %b, expected out = %b, got out = %b", sel, in, i, out);
+        begin
+            $display("--- Starting MUX 8x1 Tests ---");
+
+            // Test 1: Check each channel when its input bit is HIGH (1)
+            for (i = 0; i < 8; i = i + 1) begin
+                sel = i;
+                in = (1 << i); // Creates walking ones (e.g., 00000001, 00000010, etc.)
+                #10;
+                $display("sel = %b, in = %b, out = %b", sel, in, out);
+                if (out !== 1'b1) begin
+                    $error("Test Failed: sel = %b, in = %b, expected out = 1, got out = %b", sel, in, out);
+                end
             end
+
+            // Test 2: Check each channel when all inputs are LOW (0)
+            for (i = 0; i < 8; i = i + 1) begin
+                sel = i;
+                in = 8'b00000000;
+                #10;
+                $display("sel = %b, in = %b, out = %b", sel, in, out);
+                if (out !== 1'b0) begin
+                    $error("Test Failed: sel = %b, in = %b, expected out = 0, got out = %b", sel, in, out);
+                end
+            end
+
+            $display("All tests completed successfully!");
+            $finish;
         end
-        $display("All tests passed!");
-        $finish;
-    end
+    endtask
 
 endmodule
