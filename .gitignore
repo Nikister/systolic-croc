@@ -91,3 +91,4 @@ __pycache__/
 /yosys/out
 # internal CI checkout of croc-nonfree
 /nonfree
+.aider*

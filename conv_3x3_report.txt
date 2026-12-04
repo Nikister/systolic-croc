@@ -1,0 +1,65 @@
+----------------------------------------
+Starting integrated 3x3 convolution test
+Image dimensions : 32 x 32
+Expected windows : 900
+----------------------------------------
+
+========================================
+TEST 1: Continuous input
+Gap interval     : 0
+Gap cycles       : 0
+========================================
+----------------------------------------
+Expected results : 900
+Observed results : 900
+Unprocessed      : 0
+Errors           : 0
+----------------------------------------
+TEST PASSED
+
+========================================
+TEST 2: One-cycle gaps
+Gap interval     : 16
+Gap cycles       : 1
+========================================
+----------------------------------------
+Expected results : 900
+Observed results : 900
+Unprocessed      : 0
+Errors           : 0
+----------------------------------------
+TEST PASSED
+
+========================================
+TEST 3: Three-cycle gaps
+Gap interval     : 16
+Gap cycles       : 3
+========================================
+----------------------------------------
+Expected results : 900
+Observed results : 900
+Unprocessed      : 0
+Errors           : 0
+----------------------------------------
+TEST PASSED
+
+========================================
+TEST 4: Longer input gaps
+Gap interval     : 100
+Gap cycles       : 5
+========================================
+----------------------------------------
+Expected results : 900
+Observed results : 900
+Unprocessed      : 0
+Errors           : 0
+----------------------------------------
+TEST PASSED
+
+========================================
+INTEGRATED CONVOLUTION TEST COMPLETE
+========================================
+- verilator/tutorial/image_conv_3x3_tb.sv:502: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 45us; walltime 0.002 s; speed 18.576 ms/s
+- Verilator: cpu 0.002 s on 1 threads; allocated 4 MB

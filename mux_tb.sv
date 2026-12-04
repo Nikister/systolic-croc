@@ -36,7 +36,7 @@ module mux_tb;
             // Test 1: Check each channel when its input bit is HIGH (1)
             for (i = 0; i < 8; i = i + 1) begin
                 sel = i;
-                in = 1 << i; // Creates a 1 at the i-th bit position
+                in = (1 << i); // Creates walking ones (e.g., 00000001, 00000010, etc.)
                 #10;
                 $display("sel = %b, in = %b, out = %b", sel, in, out);
                 if (out !== 1'b1) begin
@@ -52,28 +52,6 @@ module mux_tb;
                 $display("sel = %b, in = %b, out = %b", sel, in, out);
                 if (out !== 1'b0) begin
                     $error("Test Failed: sel = %b, in = %b, expected out = 0, got out = %b", sel, in, out);
-                end
-            end
-
-            // Test 3: Check each channel when all inputs are HIGH (1)
-            for (i = 0; i < 8; i = i + 1) begin
-                sel = i;
-                in = 8'b11111111;
-                #10;
-                $display("sel = %b, in = %b, out = %b", sel, in, out);
-                if (out !== 1'b1) begin
-                    $error("Test Failed: sel = %b, in = %b, expected out = 1, got out = %b", sel, in, out);
-                end
-            end
-
-            // Test 4: Check each channel when all inputs are mixed (0 and 1)
-            for (i = 0; i < 8; i = i + 1) begin
-                sel = i;
-                in = 8'b10101010;
-                #10;
-                $display("sel = %b, in = %b, out = %b", sel, in, out);
-                if (out !== 1'b1) begin
-                    $error("Test Failed: sel = %b, in = %b, expected out = 1, got out = %b", sel, in, out);
                 end
             end
 

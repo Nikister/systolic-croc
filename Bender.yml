@@ -72,6 +72,11 @@ sources:
       - rtl/test/tb_croc_pkg.sv
       - rtl/test/croc_vip.sv
       - rtl/test/tb_croc_soc.sv
+  # Multiplexer tutorial      
+  - target: mux_tutorial
+    files:
+      - rtl/tutorial/mux_8x1.sv
+      - verilator/tutorial/mux_8x1_tb.sv 
 
   - target: any(genesys2, basys3)
     files:

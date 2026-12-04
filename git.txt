@@ -1,0 +1,38 @@
+Cloning into '/fosic/designs/croc/artistic/artistic'...
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+fatal: clone of 'git@github.com:pulp-platform/artistic.git' into submodule path '/fosic/designs/croc/artistic/artistic' failed
+Failed to clone 'artistic/artistic'. Retry scheduled
+Cloning into '/fosic/designs/croc/artistic/artistic'...
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+fatal: clone of 'git@github.com:pulp-platform/artistic.git' into submodule path '/fosic/designs/croc/artistic/artistic' failed
+Failed to clone 'artistic/artistic' a second time, aborting
+
+
+Ovo je resenje za ovu gresku:
+This error happens because the .gitmodules file in your repository defines the pulp-platform/artistic submodule using an SSH URL (git@github.com:...), and your Docker container does not have access to your host machine's SSH keys.
+
+Since pulp-platform/artistic is a public GitHub repository, the cleanest and safest fix is to tell Git inside the container to automatically rewrite GitHub SSH URLs to HTTPS URLs, which do not require SSH keys.
+
+Method 1: Rewrite SSH URLs to HTTPS (Recommended for Public Repos)
+Run these commands inside your Docker container (or add them to your Dockerfile right before cloning/updating submodules):
+
+Configure Git to rewrite SSH URLs to HTTPS:
+
+Bash
+git config --global url."https://github.com/".insteadOf "git@github.com:"
+Verification: Run git config --global --get-regexp url and confirm it outputs url.[https://github.com/.insteadof](https://github.com/.insteadof) git@github.com:.
+
+Re-run the submodule update:
+
+Bash
+git submodule update --init --recursive
+
+Kada god budem ispocetka pokretao docker image, bice potrebna oba modifikacija.

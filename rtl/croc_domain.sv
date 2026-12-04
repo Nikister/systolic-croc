@@ -235,7 +235,7 @@ module croc_domain import croc_pkg::*; #(
     .instr_addr_o   ( core_instr_obi_req.a.addr  ),
     .instr_rdata_i  ( core_instr_obi_rsp.r.rdata ),
     .instr_err_i    ( core_instr_obi_rsp.r.err   ),
-
+    // Core's data interface
     .data_req_o     ( core_data_obi_req.req      ),
     .data_gnt_i     ( core_data_obi_rsp.gnt      ),
     .data_rvalid_i  ( core_data_obi_rsp.rvalid   ),
