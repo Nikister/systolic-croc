@@ -27,23 +27,23 @@ COEFFICIENT_PORTS = [
     "coeff_20", "coeff_21", "coeff_22",
 ]
 
-
 async def reset_dut(dut):
+    # Wait until the next falling edge before driving inputs.
+    await FallingEdge(dut.clk)
 
     dut.reset.value = 1
     dut.pixel_valid.value = 0
     dut.pixel_in.value = 0
 
-    for port in COEFFICIENT_PORTS:
-        getattr(dut, port).value = 0
-
+    # Hold reset for five clock cycles.
     await ClockCycles(dut.clk, 5)
 
+    # Deassert reset on a falling edge.
     await FallingEdge(dut.clk)
     dut.reset.value = 0
 
+    # Allow the DUT to resume normal operation.
     await ClockCycles(dut.clk, 1)
-
 
 def configure_kernel(dut, kernel):
 
