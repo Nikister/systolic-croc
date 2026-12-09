@@ -1,14 +1,2 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuites name="cocotb tests"><testsuite name="test_image_conv_3x3" errors="0" failures="1" skipped="0" tests="1" time="0.047" timestamp="2026-12-09T15:32:26.505741+00:00" hostname="a8720f004f2d"><testcase classname="test_image_conv_3x3" name="test_convolution_3x3" time="0.047"><failure message="Attempting settings a value during the ReadOnly phase." type="RuntimeError">Traceback (most recent call last):
-  File "/fosic/designs/croc/verilator/tutorial/cocotb/test_image_conv_3x3.py", line 225, in test_convolution_3x3
-    await run_convolution_test(
-  File "/fosic/designs/croc/verilator/tutorial/cocotb/test_image_conv_3x3.py", line 120, in run_convolution_test
-    await reset_dut(dut)
-  File "/fosic/designs/croc/verilator/tutorial/cocotb/test_image_conv_3x3.py", line 33, in reset_dut
-    dut.reset.value = 1
-    ^^^^^^^^^^^^^^^
-  File "/usr/local/lib/python3.12/dist-packages/cocotb/handle.py", line 876, in value
-    raise RuntimeError("Attempting settings a value during the ReadOnly phase.")
-RuntimeError: Attempting settings a value during the ReadOnly phase.
-</failure><properties><property name="cocotb" value="True" /><property name="random_seed" value="1796830346" /><property name="file" value="/fosic/designs/croc/verilator/tutorial/cocotb/test_image_conv_3x3.py" /><property name="line" value="185" /><property name="sim_time_unit" value="ns" /><property name="sim_time_start" value="0.0" /><property name="sim_time_stop" value="10390.0" /><property name="sim_time_duration" value="10390.0" /><property name="sim_time_ratio" value="222561.24075008056" /></properties><system-err>Test failed with COCOTB_RANDOM_SEED=1796830346
-</system-err></testcase></testsuite></testsuites>
+<testsuites name="cocotb tests"><testsuite name="test_image_conv_3x3" errors="0" failures="0" skipped="0" tests="1" time="0.219" timestamp="2026-12-09T16:00:17.979552+00:00" hostname="a8720f004f2d"><testcase classname="test_image_conv_3x3" name="test_convolution_3x3" time="0.219"><properties><property name="cocotb" value="True" /><property name="random_seed" value="1796832017" /><property name="file" value="/fosic/designs/croc/verilator/tutorial/cocotb/test_image_conv_3x3.py" /><property name="line" value="185" /><property name="sim_time_unit" value="ns" /><property name="sim_time_start" value="0.0" /><property name="sim_time_stop" value="52960.0" /><property name="sim_time_duration" value="52960.0" /><property name="sim_time_ratio" value="241575.93777925748" /></properties></testcase></testsuite></testsuites>
