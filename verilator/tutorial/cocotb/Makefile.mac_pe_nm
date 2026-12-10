@@ -1,0 +1,14 @@
+
+SIM = verilator
+TOPLEVEL_LANG = verilog
+
+COCOTB_TEST_MODULES = test_mac_pe_nm
+TOPLEVEL = mac_pe_nm
+
+VERILOG_SOURCES = \
+    $(abspath ../../../rtl/tutorial/mac_pe_nm.sv)
+
+COMPILE_ARGS += --timing
+
+include $(shell cocotb-config --makefiles)/Makefile.sim
+
