@@ -1,0 +1,43 @@
+
+SIM = verilator
+TOPLEVEL_LANG = verilog
+
+TOPLEVEL = mac_array_nm
+COCOTB_TEST_MODULES = test_mac_array_nm
+
+# Default configuration: 3x3
+KERNEL_ROWS ?= 3
+KERNEL_COLS ?= 3
+
+# Pass parameters to Verilator.
+COMPILE_ARGS += --timing
+COMPILE_ARGS += -GKERNEL_ROWS=$(KERNEL_ROWS)
+COMPILE_ARGS += -GKERNEL_COLS=$(KERNEL_COLS)
+
+# Make the same dimensions available to Python.
+export KERNEL_ROWS
+export KERNEL_COLS
+
+# Separate build directories prevent configuration conflicts.
+SIM_BUILD = sim_build/mac_array_$(KERNEL_ROWS)x$(KERNEL_COLS)
+
+VERILOG_SOURCES = \
+    $(abspath ../../../rtl/tutorial/mac_pe_nm.sv) \
+    $(abspath ../../../rtl/tutorial/mac_array_nm.sv)
+
+include $(shell cocotb-config --makefiles)/Makefile.sim
+
+
+# Run all requested configurations.
+.PHONY: run-matrix
+
+run-matrix:
+	$(MAKE) -f Makefile.mac_array_nm clean
+	$(MAKE) -f Makefile.mac_array_nm SIM=verilator KERNEL_ROWS=1 KERNEL_COLS=1
+	$(MAKE) -f Makefile.mac_array_nm SIM=verilator KERNEL_ROWS=1 KERNEL_COLS=5
+	$(MAKE) -f Makefile.mac_array_nm SIM=verilator KERNEL_ROWS=3 KERNEL_COLS=3
+	$(MAKE) -f Makefile.mac_array_nm SIM=verilator KERNEL_ROWS=3 KERNEL_COLS=5
+	$(MAKE) -f Makefile.mac_array_nm SIM=verilator KERNEL_ROWS=5 KERNEL_COLS=3
+	$(MAKE) -f Makefile.mac_array_nm SIM=verilator KERNEL_ROWS=5 KERNEL_COLS=5
+	$(MAKE) -f Makefile.mac_array_nm SIM=verilator KERNEL_ROWS=5 KERNEL_COLS=8
+

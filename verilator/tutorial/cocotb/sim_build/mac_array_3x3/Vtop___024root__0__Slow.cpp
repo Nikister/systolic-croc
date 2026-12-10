@@ -1,0 +1,512 @@
+// Verilated -*- C++ -*-
+// DESCRIPTION: Verilator output: Design implementation internals
+// See Vtop.h for the primary calling header
+
+#include "Vtop__pch.h"
+
+VL_ATTR_COLD void Vtop___024root___eval_static(Vtop___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___eval_static\n"); );
+    Vtop__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Body
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__clk__0 
+        = vlSelfRef.mac_array_nm__DOT__clk;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__reset__0 
+        = vlSelfRef.mac_array_nm__DOT__reset;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__clk__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__clk;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__reset__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__reset;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__clk__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__clk;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__reset__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__reset;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__clk__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__clk;
+    vlSelfRef.__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__reset__0 
+        = vlSelfRef.mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__reset;
+}
+
+VL_ATTR_COLD void Vtop___024root___eval_initial(Vtop___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___eval_initial\n"); );
+    Vtop__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Body
+    {
+        // Inlined CFunc: _eval_initial__TOP
+        vlSelfRef.mac_array_nm__DOT__reduce_data[0U][3U] = 0U;
+        vlSelfRef.mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__partial_sum_in = 0U;
+        vlSelfRef.mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__partial_sum_in = 0U;
+        vlSelfRef.mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__partial_sum_in = 0U;
+    }
+}
+
+#ifdef VL_DEBUG
+VL_ATTR_COLD void Vtop___024root___dump_triggers__stl(const VlUnpacked<QData/*63:0*/, 1> &triggers, const std::string &tag);
+#endif  // VL_DEBUG
+VL_ATTR_COLD bool Vtop___024root___trigger_anySet__stl(const VlUnpacked<QData/*63:0*/, 1> &in);
+void Vtop___024root___ico_sequent__TOP__0(Vtop___024root* vlSelf);
+
+VL_ATTR_COLD bool Vtop___024root___eval_stl(Vtop___024root* vlSelf, CData/*0:0*/ firstIteration) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___eval_stl\n"); );
+    Vtop__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Locals
+    CData/*0:0*/ __VstlExecute;
+    // Body
+    vlSelfRef.__VstlTriggered[0U] = ((0xfffffffffffffffeULL 
+                                      & vlSelfRef.__VstlTriggered[0U]) 
+                                     | (IData)((IData)(firstIteration)));
+#ifdef VL_DEBUG
+    if (VL_UNLIKELY(vlSymsp->_vm_contextp__->debug())) {
+        Vtop___024root___dump_triggers__stl(vlSelfRef.__VstlTriggered, "stl"s);
+    }
+#endif
+    __VstlExecute = Vtop___024root___trigger_anySet__stl(vlSelfRef.__VstlTriggered);
+    if (__VstlExecute) {
+        {
+            // Inlined CFunc: _eval_body__stl
+            if ((1ULL & vlSelfRef.__VstlTriggered[0U])) {
+                Vtop___024root___ico_sequent__TOP__0(vlSelf);
+            }
+        }
+    }
+    return (__VstlExecute);
+}
+
+VL_ATTR_COLD void Vtop___024root___eval_dump_triggers__stl(Vtop___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___eval_dump_triggers__stl\n"); );
+    Vtop__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Body
+#ifdef VL_DEBUG
+    Vtop___024root___dump_triggers__stl(vlSelfRef.__VstlTriggered, "stl"s);
+#endif
+}
+
+#ifdef VL_DEBUG
+VL_ATTR_COLD void Vtop___024root___dump_triggers__ico(const VlUnpacked<QData/*63:0*/, 1> &triggers, const std::string &tag);
+#endif  // VL_DEBUG
+
+VL_ATTR_COLD void Vtop___024root___eval_dump_triggers__ico(Vtop___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___eval_dump_triggers__ico\n"); );
+    Vtop__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Body
+#ifdef VL_DEBUG
+    Vtop___024root___dump_triggers__ico(vlSelfRef.__VicoTriggered, "ico"s);
+#endif
+}
+
+#ifdef VL_DEBUG
+VL_ATTR_COLD void Vtop___024root___dump_triggers__act(const VlUnpacked<QData/*63:0*/, 1> &triggers, const std::string &tag);
+#endif  // VL_DEBUG
+
+VL_ATTR_COLD void Vtop___024root___eval_dump_triggers__act(Vtop___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___eval_dump_triggers__act\n"); );
+    Vtop__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Body
+#ifdef VL_DEBUG
+    Vtop___024root___dump_triggers__act(vlSelfRef.__VactTriggered, "act"s);
+#endif
+}
+
+VL_ATTR_COLD void Vtop___024root___eval_dump_triggers__nba(Vtop___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___eval_dump_triggers__nba\n"); );
+    Vtop__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Body
+#ifdef VL_DEBUG
+    Vtop___024root___dump_triggers__act(vlSelfRef.__VnbaTriggered, "nba"s);
+#endif
+}
+
+VL_ATTR_COLD void Vtop___024root___eval_dump_triggers__obs(Vtop___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___eval_dump_triggers__obs\n"); );
+    Vtop__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+}
+
+VL_ATTR_COLD void Vtop___024root___eval_dump_triggers__react(Vtop___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___eval_dump_triggers__react\n"); );
+    Vtop__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+}
+
+VL_ATTR_COLD void Vtop___024root___eval_final(Vtop___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___eval_final\n"); );
+    Vtop__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+}
+
+#ifdef VL_DEBUG
+VL_ATTR_COLD void Vtop___024root___dump_triggers__stl(const VlUnpacked<QData/*63:0*/, 1> &triggers, const std::string &tag) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___dump_triggers__stl\n"); );
+    // Body
+    if ((1U & (~ (IData)(Vtop___024root___trigger_anySet__stl(triggers))))) {
+        VL_DBG_MSGS("         No '" + tag + "' region triggers active\n");
+    }
+    if ((1U & (IData)(triggers[0U]))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 0 is active: Internal 'stl' trigger - first iteration\n");
+    }
+}
+#endif  // VL_DEBUG
+
+VL_ATTR_COLD bool Vtop___024root___trigger_anySet__stl(const VlUnpacked<QData/*63:0*/, 1> &in) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___trigger_anySet__stl\n"); );
+    // Locals
+    IData/*31:0*/ n;
+    // Body
+    n = 0U;
+    do {
+        if (in[n]) {
+            return (1U);
+        }
+        n = ((IData)(1U) + n);
+    } while ((1U > n));
+    return (0U);
+}
+
+bool Vtop___024root___trigger_anySet__ico(const VlUnpacked<QData/*63:0*/, 1> &in);
+
+#ifdef VL_DEBUG
+VL_ATTR_COLD void Vtop___024root___dump_triggers__ico(const VlUnpacked<QData/*63:0*/, 1> &triggers, const std::string &tag) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___dump_triggers__ico\n"); );
+    // Body
+    if ((1U & (~ (IData)(Vtop___024root___trigger_anySet__ico(triggers))))) {
+        VL_DBG_MSGS("         No '" + tag + "' region triggers active\n");
+    }
+    if ((1U & (IData)(triggers[0U]))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 0 is active: Internal 'ico' trigger - first iteration\n");
+    }
+}
+#endif  // VL_DEBUG
+
+bool Vtop___024root___trigger_anySet__act(const VlUnpacked<QData/*63:0*/, 1> &in);
+
+#ifdef VL_DEBUG
+VL_ATTR_COLD void Vtop___024root___dump_triggers__act(const VlUnpacked<QData/*63:0*/, 1> &triggers, const std::string &tag) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___dump_triggers__act\n"); );
+    // Body
+    if ((1U & (~ (IData)(Vtop___024root___trigger_anySet__act(triggers))))) {
+        VL_DBG_MSGS("         No '" + tag + "' region triggers active\n");
+    }
+    if ((1U & (IData)(triggers[0U]))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 0 is active: @(posedge mac_array_nm.clk)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 1U)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 1 is active: @(posedge mac_array_nm.reset)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 2U)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 2 is active: @(posedge mac_array_nm.gen_row[2].gen_col[2].gen_remaining_cols.i_mac_pe.clk)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 3U)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 3 is active: @(posedge mac_array_nm.gen_row[2].gen_col[2].gen_remaining_cols.i_mac_pe.reset)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 4U)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 4 is active: @(posedge mac_array_nm.gen_row[2].gen_col[1].gen_remaining_cols.i_mac_pe.clk)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 5U)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 5 is active: @(posedge mac_array_nm.gen_row[2].gen_col[1].gen_remaining_cols.i_mac_pe.reset)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 6U)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 6 is active: @(posedge mac_array_nm.gen_row[2].gen_col[0].gen_first_col.i_mac_pe.clk)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 7U)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 7 is active: @(posedge mac_array_nm.gen_row[2].gen_col[0].gen_first_col.i_mac_pe.reset)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 8U)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 8 is active: @(posedge mac_array_nm.gen_row[1].gen_col[2].gen_remaining_cols.i_mac_pe.clk)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 9U)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 9 is active: @(posedge mac_array_nm.gen_row[1].gen_col[2].gen_remaining_cols.i_mac_pe.reset)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 0x0000000aU)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 10 is active: @(posedge mac_array_nm.gen_row[1].gen_col[1].gen_remaining_cols.i_mac_pe.clk)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 0x0000000bU)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 11 is active: @(posedge mac_array_nm.gen_row[1].gen_col[1].gen_remaining_cols.i_mac_pe.reset)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 0x0000000cU)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 12 is active: @(posedge mac_array_nm.gen_row[1].gen_col[0].gen_first_col.i_mac_pe.clk)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 0x0000000dU)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 13 is active: @(posedge mac_array_nm.gen_row[1].gen_col[0].gen_first_col.i_mac_pe.reset)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 0x0000000eU)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 14 is active: @(posedge mac_array_nm.gen_row[0].gen_col[2].gen_remaining_cols.i_mac_pe.clk)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 0x0000000fU)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 15 is active: @(posedge mac_array_nm.gen_row[0].gen_col[2].gen_remaining_cols.i_mac_pe.reset)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 0x00000010U)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 16 is active: @(posedge mac_array_nm.gen_row[0].gen_col[1].gen_remaining_cols.i_mac_pe.clk)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 0x00000011U)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 17 is active: @(posedge mac_array_nm.gen_row[0].gen_col[1].gen_remaining_cols.i_mac_pe.reset)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 0x00000012U)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 18 is active: @(posedge mac_array_nm.gen_row[0].gen_col[0].gen_first_col.i_mac_pe.clk)\n");
+    }
+    if ((1U & (IData)((triggers[0U] >> 0x00000013U)))) {
+        VL_DBG_MSGS("         '" + tag + "' region trigger index 19 is active: @(posedge mac_array_nm.gen_row[0].gen_col[0].gen_first_col.i_mac_pe.reset)\n");
+    }
+}
+#endif  // VL_DEBUG
+
+VL_ATTR_COLD void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___ctor_var_reset\n"); );
+    Vtop__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Body
+    const uint64_t __VscopeHash = VL_MURMUR64_HASH(vlSelf->vlNamep);
+    vlSelf->clk = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 16707436170211756652ull);
+    vlSelf->reset = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 9928399931838511862ull);
+    vlSelf->window_valid = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 12915540229475422664ull);
+    for (int __Vi0 = 0; __Vi0 < 3; ++__Vi0) {
+        for (int __Vi1 = 0; __Vi1 < 3; ++__Vi1) {
+            vlSelf->pixel_window[__Vi0][__Vi1] = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 17070665742499715080ull);
+        }
+    }
+    for (int __Vi0 = 0; __Vi0 < 3; ++__Vi0) {
+        for (int __Vi1 = 0; __Vi1 < 3; ++__Vi1) {
+            vlSelf->coeff[__Vi0][__Vi1] = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 6496201472700353870ull);
+        }
+    }
+    vlSelf->result_valid = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 8916821378957780047ull);
+    vlSelf->result = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 16664408842984530663ull);
+    vlSelf->mac_array_nm__DOT__clk = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 12326065960018960474ull);
+    vlSelf->mac_array_nm__DOT__reset = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 14075674350029366186ull);
+    vlSelf->mac_array_nm__DOT__window_valid = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 13043073912208922024ull);
+    for (int __Vi0 = 0; __Vi0 < 3; ++__Vi0) {
+        for (int __Vi1 = 0; __Vi1 < 3; ++__Vi1) {
+            vlSelf->mac_array_nm__DOT__pixel_window[__Vi0][__Vi1] = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 18376781615407965098ull);
+        }
+    }
+    for (int __Vi0 = 0; __Vi0 < 3; ++__Vi0) {
+        for (int __Vi1 = 0; __Vi1 < 3; ++__Vi1) {
+            vlSelf->mac_array_nm__DOT__coeff[__Vi0][__Vi1] = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 13703158603752362186ull);
+        }
+    }
+    vlSelf->mac_array_nm__DOT__result_valid = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 526666773718539685ull);
+    vlSelf->mac_array_nm__DOT__result = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 11570491703164793884ull);
+    for (int __Vi0 = 0; __Vi0 < 3; ++__Vi0) {
+        for (int __Vi1 = 0; __Vi1 < 3; ++__Vi1) {
+            vlSelf->mac_array_nm__DOT__pixel_aligned[__Vi0][__Vi1] = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 15419976129662767974ull);
+        }
+    }
+    for (int __Vi0 = 0; __Vi0 < 3; ++__Vi0) {
+        for (int __Vi1 = 0; __Vi1 < 3; ++__Vi1) {
+            vlSelf->mac_array_nm__DOT__pe_sum[__Vi0][__Vi1] = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 6818763655666565747ull);
+        }
+    }
+    for (int __Vi0 = 0; __Vi0 < 3; ++__Vi0) {
+        for (int __Vi1 = 0; __Vi1 < 3; ++__Vi1) {
+            vlSelf->mac_array_nm__DOT__pe_valid[__Vi0][__Vi1] = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 13779207315557767110ull);
+        }
+    }
+    for (int __Vi0 = 0; __Vi0 < 3; ++__Vi0) {
+        for (int __Vi1 = 0; __Vi1 < 4; ++__Vi1) {
+            vlSelf->mac_array_nm__DOT__reduce_data[__Vi0][__Vi1] = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 9667821639393861056ull);
+        }
+    }
+    vlSelf->mac_array_nm__DOT__reduce_valid = VL_SCOPED_RAND_RESET_I(3, __VscopeHash, 16629162091260898018ull);
+    for (int __Vi0 = 0; __Vi0 < 1; ++__Vi0) {
+        vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__pixel_delay[__Vi0] = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 4240441329963217688ull);
+    }
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__unnamedblk1__DOT__d = 0;
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__unnamedblk2__DOT__d = 0;
+    for (int __Vi0 = 0; __Vi0 < 2; ++__Vi0) {
+        vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__pixel_delay[__Vi0] = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 11871160024361823153ull);
+    }
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__unnamedblk1__DOT__d = 0;
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__unnamedblk2__DOT__d = 0;
+    for (int __Vi0 = 0; __Vi0 < 1; ++__Vi0) {
+        vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__pixel_delay[__Vi0] = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 8145372641707744841ull);
+    }
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__unnamedblk1__DOT__d = 0;
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__unnamedblk2__DOT__d = 0;
+    for (int __Vi0 = 0; __Vi0 < 2; ++__Vi0) {
+        vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__pixel_delay[__Vi0] = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 3453367517161185921ull);
+    }
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__unnamedblk1__DOT__d = 0;
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__unnamedblk2__DOT__d = 0;
+    for (int __Vi0 = 0; __Vi0 < 1; ++__Vi0) {
+        vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__pixel_delay[__Vi0] = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 9512468799040932708ull);
+    }
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__unnamedblk1__DOT__d = 0;
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__unnamedblk2__DOT__d = 0;
+    for (int __Vi0 = 0; __Vi0 < 2; ++__Vi0) {
+        vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__pixel_delay[__Vi0] = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 12867733982407331665ull);
+    }
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__unnamedblk1__DOT__d = 0;
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__unnamedblk2__DOT__d = 0;
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 9939972272111723663ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 4738380701846595667ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__valid_in = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 18091902676047420082ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__pixel_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 2706864756399750958ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__coeff_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 8693924890719925491ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__partial_sum_in = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 12545971142135827453ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__valid_out = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 70872832482956840ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__partial_sum_out = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 18155326860369232726ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__pixel_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 8465067622523793984ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__coeff_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 16209053089989320509ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__product = VL_SCOPED_RAND_RESET_I(16, __VscopeHash, 4745704314072150640ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__product_extended = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 604856270409192669ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 15960383862851601545ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 13642183459602960594ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__valid_in = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 14560024144218552385ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__pixel_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 17372391268204564634ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__coeff_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 3310839329677406210ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__partial_sum_in = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 2084902704019926608ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__valid_out = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 3226663630054933924ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__partial_sum_out = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 11207752273475113649ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__pixel_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 3891683620896300979ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__coeff_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 14311341923963158024ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__product = VL_SCOPED_RAND_RESET_I(16, __VscopeHash, 17637540779796306471ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__product_extended = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 428752773525245792ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__clk = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 15055701136282314816ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__reset = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 12286267572767308357ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__valid_in = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 7547174026896346975ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__pixel_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 3290285430958164622ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__coeff_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 17539008217305695090ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__partial_sum_in = 0U;
+    ;
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__valid_out = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 6543299412672852222ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__partial_sum_out = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 6535660454125192699ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__pixel_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 6229008759800119618ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__coeff_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 7875543183190597560ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__product = VL_SCOPED_RAND_RESET_I(16, __VscopeHash, 8791773367473743533ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__product_extended = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 11611252417196986250ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 12251338260230545647ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 592746235072715765ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__valid_in = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 17777380882511034334ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__pixel_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 10147994542283270572ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__coeff_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 12936606141074538882ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__partial_sum_in = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 5822388719985239752ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__valid_out = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 7325979416785467159ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__partial_sum_out = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 1810407822547749277ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__pixel_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 974009222066849438ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__coeff_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 18099941467174020241ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__product = VL_SCOPED_RAND_RESET_I(16, __VscopeHash, 16751442089682559281ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__product_extended = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 10723120638255839801ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 7839692858585172165ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 5495215004925735184ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__valid_in = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 8098175556565906396ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__pixel_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 11441160555671335072ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__coeff_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 1566515732678912703ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__partial_sum_in = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 6940230973162390456ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__valid_out = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 12771257319820570170ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__partial_sum_out = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 13433482962390431667ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__pixel_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 1546703444860151440ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__coeff_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 5327445574249572586ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__product = VL_SCOPED_RAND_RESET_I(16, __VscopeHash, 13692724879905553066ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__product_extended = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 15945722838263948934ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__clk = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 13968257468556326447ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__reset = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 16678386782377737769ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__valid_in = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 15952717129581376343ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__pixel_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 13252894927991273461ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__coeff_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 8868325988092543715ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__partial_sum_in = 0U;
+    ;
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__valid_out = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 6848690980276133021ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__partial_sum_out = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 7280959191178533901ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__pixel_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 12140807186321786369ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__coeff_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 9190427679688044669ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__product = VL_SCOPED_RAND_RESET_I(16, __VscopeHash, 6044393299848917157ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__product_extended = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 11631479509535701264ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 15918328162502959437ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 6965125634462676770ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__valid_in = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 12298907231035928475ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__pixel_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 18161657473949899446ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__coeff_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 5597959003426164733ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__partial_sum_in = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 15845627537247491156ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__valid_out = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 6034216157350055397ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__partial_sum_out = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 17266679964334676119ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__pixel_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 14011523819016852903ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__coeff_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 6279268123355918749ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__product = VL_SCOPED_RAND_RESET_I(16, __VscopeHash, 7248313122483352871ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__product_extended = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 13566728034989997870ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 9030120693605961639ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 13610818524452050878ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__valid_in = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 1297354877601639369ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__pixel_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 1628172670750575622ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__coeff_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 5807265549175566252ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__partial_sum_in = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 2929447933761999627ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__valid_out = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 14756501644858172062ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__partial_sum_out = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 8950588890540192062ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__pixel_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 10686935703856557149ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__coeff_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 3802971641829972632ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__product = VL_SCOPED_RAND_RESET_I(16, __VscopeHash, 3527794024076386386ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__product_extended = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 2110826534203916026ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__clk = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 13805803172076529866ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__reset = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 2230228481735014014ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__valid_in = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 14356238913897315439ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__pixel_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 11791277515651235521ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__coeff_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 3947160864800935883ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__partial_sum_in = 0U;
+    ;
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__valid_out = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 3615921903173509168ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__partial_sum_out = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 5397467248613187173ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__pixel_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 8815057610660416499ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__coeff_operand = VL_SCOPED_RAND_RESET_I(9, __VscopeHash, 13364882833946908310ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__product = VL_SCOPED_RAND_RESET_I(16, __VscopeHash, 16486753850350107019ull);
+    vlSelf->mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__product_extended = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 16998295610042053513ull);
+    for (int __Vi0 = 0; __Vi0 < 1; ++__Vi0) {
+        vlSelf->__VstlTriggered[__Vi0] = 0;
+    }
+    for (int __Vi0 = 0; __Vi0 < 1; ++__Vi0) {
+        vlSelf->__VicoTriggered[__Vi0] = 0;
+    }
+    for (int __Vi0 = 0; __Vi0 < 1; ++__Vi0) {
+        vlSelf->__VactTriggered[__Vi0] = 0;
+    }
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__clk__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__reset__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__clk__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__2__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__reset__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__clk__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__1__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__reset__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__2__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__clk__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__1__KET____DOT__gen_remaining_cols__DOT__i_mac_pe__DOT__reset__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__clk__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__mac_array_nm__DOT__gen_row__BRA__0__KET____DOT__gen_col__BRA__0__KET____DOT__gen_first_col__DOT__i_mac_pe__DOT__reset__0 = 0;
+    for (int __Vi0 = 0; __Vi0 < 1; ++__Vi0) {
+        vlSelf->__VnbaTriggered[__Vi0] = 0;
+    }
+}
