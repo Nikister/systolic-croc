@@ -36,7 +36,7 @@ class MacPeReference:
         if value & sign_bit:
             value -= (1 << width)
 
-    return value
+        return value
 
     @staticmethod
     def wrap_signed(value, width):

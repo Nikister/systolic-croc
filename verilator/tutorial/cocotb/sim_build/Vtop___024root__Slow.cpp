@@ -5,12 +5,11 @@
 #include "Vtop__pch.h"
 
 // Parameter definitions for Vtop___024root
-constexpr CData/*4:0*/ Vtop___024root::image_conv_3x3__DOT__i_image_window_3x3__DOT__LAST_X;
-constexpr CData/*4:0*/ Vtop___024root::image_conv_3x3__DOT__i_image_window_3x3__DOT__LAST_Y;
-constexpr IData/*31:0*/ Vtop___024root::image_conv_3x3__DOT__i_image_window_3x3__DOT__IMAGE_WIDTH;
-constexpr IData/*31:0*/ Vtop___024root::image_conv_3x3__DOT__i_image_window_3x3__DOT__IMAGE_HEIGHT;
-constexpr IData/*31:0*/ Vtop___024root::image_conv_3x3__DOT__i_image_window_3x3__DOT__X_COUNT_WIDTH;
-constexpr IData/*31:0*/ Vtop___024root::image_conv_3x3__DOT__i_image_window_3x3__DOT__Y_COUNT_WIDTH;
+constexpr IData/*31:0*/ Vtop___024root::mac_pe_nm__DOT__PIXEL_WIDTH;
+constexpr IData/*31:0*/ Vtop___024root::mac_pe_nm__DOT__COEFF_WIDTH;
+constexpr IData/*31:0*/ Vtop___024root::mac_pe_nm__DOT__ACC_WIDTH;
+constexpr IData/*31:0*/ Vtop___024root::mac_pe_nm__DOT__OPERAND_WIDTH;
+constexpr IData/*31:0*/ Vtop___024root::mac_pe_nm__DOT__PRODUCT_WIDTH;
 
 
 void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf);

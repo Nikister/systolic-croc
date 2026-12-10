@@ -12,19 +12,12 @@ Vtop::Vtop(VerilatedContext* _vcontextp__, const char* _vcname__)
     , m_evalLoop{*this, /*convergeLimit:*/ 10000}
     , clk{vlSymsp->TOP.clk}
     , reset{vlSymsp->TOP.reset}
-    , pixel_valid{vlSymsp->TOP.pixel_valid}
+    , valid_in{vlSymsp->TOP.valid_in}
     , pixel_in{vlSymsp->TOP.pixel_in}
-    , coeff_00{vlSymsp->TOP.coeff_00}
-    , coeff_01{vlSymsp->TOP.coeff_01}
-    , coeff_02{vlSymsp->TOP.coeff_02}
-    , coeff_10{vlSymsp->TOP.coeff_10}
-    , coeff_11{vlSymsp->TOP.coeff_11}
-    , coeff_12{vlSymsp->TOP.coeff_12}
-    , coeff_20{vlSymsp->TOP.coeff_20}
-    , coeff_21{vlSymsp->TOP.coeff_21}
-    , coeff_22{vlSymsp->TOP.coeff_22}
-    , result_valid{vlSymsp->TOP.result_valid}
-    , result{vlSymsp->TOP.result}
+    , coeff_in{vlSymsp->TOP.coeff_in}
+    , valid_out{vlSymsp->TOP.valid_out}
+    , partial_sum_in{vlSymsp->TOP.partial_sum_in}
+    , partial_sum_out{vlSymsp->TOP.partial_sum_out}
     , rootp{&(vlSymsp->TOP)}
 {
     // Register model with the context

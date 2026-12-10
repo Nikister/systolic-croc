@@ -31,18 +31,7 @@ class alignas(VL_CACHE_LINE_BYTES) Vtop__Syms final : public VerilatedSyms {
 
     // SCOPE NAMES
     VerilatedScope* __Vscopep_TOP;
-    VerilatedScope* __Vscopep_image_conv_3x3;
-    VerilatedScope* __Vscopep_image_conv_3x3__i_image_window_3x3;
-    VerilatedScope* __Vscopep_image_conv_3x3__i_mac_array_3x3;
-    VerilatedScope* __Vscopep_image_conv_3x3__i_mac_array_3x3__pe_00;
-    VerilatedScope* __Vscopep_image_conv_3x3__i_mac_array_3x3__pe_01;
-    VerilatedScope* __Vscopep_image_conv_3x3__i_mac_array_3x3__pe_02;
-    VerilatedScope* __Vscopep_image_conv_3x3__i_mac_array_3x3__pe_10;
-    VerilatedScope* __Vscopep_image_conv_3x3__i_mac_array_3x3__pe_11;
-    VerilatedScope* __Vscopep_image_conv_3x3__i_mac_array_3x3__pe_12;
-    VerilatedScope* __Vscopep_image_conv_3x3__i_mac_array_3x3__pe_20;
-    VerilatedScope* __Vscopep_image_conv_3x3__i_mac_array_3x3__pe_21;
-    VerilatedScope* __Vscopep_image_conv_3x3__i_mac_array_3x3__pe_22;
+    VerilatedScope* __Vscopep_mac_pe_nm;
 
     // SCOPE HIERARCHY
     VerilatedHierarchy __Vhier;

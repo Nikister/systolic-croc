@@ -34,19 +34,12 @@ class alignas(VL_CACHE_LINE_BYTES) Vtop VL_NOT_FINAL : public VerilatedModel {
     // propagate new values into/out from the Verilated model.
     VL_IN8(&clk,0,0);
     VL_IN8(&reset,0,0);
-    VL_IN8(&pixel_valid,0,0);
+    VL_IN8(&valid_in,0,0);
     VL_IN8(&pixel_in,7,0);
-    VL_IN8(&coeff_00,7,0);
-    VL_IN8(&coeff_01,7,0);
-    VL_IN8(&coeff_02,7,0);
-    VL_IN8(&coeff_10,7,0);
-    VL_IN8(&coeff_11,7,0);
-    VL_IN8(&coeff_12,7,0);
-    VL_IN8(&coeff_20,7,0);
-    VL_IN8(&coeff_21,7,0);
-    VL_IN8(&coeff_22,7,0);
-    VL_OUT8(&result_valid,0,0);
-    VL_OUT(&result,31,0);
+    VL_IN8(&coeff_in,7,0);
+    VL_OUT8(&valid_out,0,0);
+    VL_IN(&partial_sum_in,31,0);
+    VL_OUT(&partial_sum_out,31,0);
 
     // CELLS
     // Public to allow access to /* verilator public */ items.
