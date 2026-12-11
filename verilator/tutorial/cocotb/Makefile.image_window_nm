@@ -1,0 +1,40 @@
+
+# Default parameters
+IMAGE_WIDTH  ?= 8
+IMAGE_HEIGHT ?= 8
+
+KERNEL_ROWS ?= 3
+KERNEL_COLS ?= 3
+
+PIXEL_WIDTH ?= 8
+
+# Cocotb / Verilator configuration
+SIM = verilator
+TOPLEVEL_LANG = verilog
+
+TOPLEVEL = image_window_nm
+COCOTB_TEST_MODULES = test_image_window_nm
+
+VERILOG_SOURCES = \
+    $(abspath ../../../rtl/tutorial/image_window_nm.sv)
+
+# SystemVerilog timing support and parameter overrides
+COMPILE_ARGS += --timing
+COMPILE_ARGS += -GIMAGE_WIDTH=$(IMAGE_WIDTH)
+COMPILE_ARGS += -GIMAGE_HEIGHT=$(IMAGE_HEIGHT)
+COMPILE_ARGS += -GKERNEL_ROWS=$(KERNEL_ROWS)
+COMPILE_ARGS += -GKERNEL_COLS=$(KERNEL_COLS)
+COMPILE_ARGS += -GPIXEL_WIDTH=$(PIXEL_WIDTH)
+
+# Pass the same parameters to the Python testbench.
+export IMAGE_WIDTH
+export IMAGE_HEIGHT
+export KERNEL_ROWS
+export KERNEL_COLS
+export PIXEL_WIDTH
+
+# Separate build directories for different configurations.
+SIM_BUILD = sim_build/image_window_$(IMAGE_WIDTH)x$(IMAGE_HEIGHT)_$(KERNEL_ROWS)x$(KERNEL_COLS)
+
+include $(shell cocotb-config --makefiles)/Makefile.sim
+
