@@ -41,9 +41,17 @@ class alignas(VL_CACHE_LINE_BYTES) Vtop__Syms final : public VerilatedSyms {
     VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__1__KET____gen_previous_rows__unnamedblk3;
     VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__1__KET____gen_previous_rows__unnamedblk4;
     VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__2__KET__;
-    VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__2__KET____gen_bottom_row;
-    VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__2__KET____gen_bottom_row__unnamedblk1;
-    VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__2__KET____gen_bottom_row__unnamedblk2;
+    VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__2__KET____gen_previous_rows;
+    VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__2__KET____gen_previous_rows__unnamedblk3;
+    VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__2__KET____gen_previous_rows__unnamedblk4;
+    VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__3__KET__;
+    VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__3__KET____gen_previous_rows;
+    VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__3__KET____gen_previous_rows__unnamedblk3;
+    VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__3__KET____gen_previous_rows__unnamedblk4;
+    VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__4__KET__;
+    VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__4__KET____gen_bottom_row;
+    VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__4__KET____gen_bottom_row__unnamedblk1;
+    VerilatedScope* __Vscopep_image_window_nm__gen_window_rows__BRA__4__KET____gen_bottom_row__unnamedblk2;
 
     // SCOPE HIERARCHY
     VerilatedHierarchy __Vhier;

@@ -203,8 +203,8 @@ VL_ATTR_COLD void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf) {
     vlSelf->pixel_valid = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 16257453768384203186ull);
     vlSelf->pixel_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 18142457610945471946ull);
     vlSelf->window_valid = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 12915540229475422664ull);
-    for (int __Vi0 = 0; __Vi0 < 3; ++__Vi0) {
-        for (int __Vi1 = 0; __Vi1 < 3; ++__Vi1) {
+    for (int __Vi0 = 0; __Vi0 < 1; ++__Vi0) {
+        for (int __Vi1 = 0; __Vi1 < 5; ++__Vi1) {
             vlSelf->pixel_window[__Vi0][__Vi1] = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 17070665742499715080ull);
         }
     }
@@ -213,25 +213,20 @@ VL_ATTR_COLD void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf) {
     vlSelf->image_window_nm__DOT__pixel_valid = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 915974267172723404ull);
     vlSelf->image_window_nm__DOT__pixel_in = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 11113576442804573294ull);
     vlSelf->image_window_nm__DOT__window_valid = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 4984199377329923025ull);
-    for (int __Vi0 = 0; __Vi0 < 3; ++__Vi0) {
-        for (int __Vi1 = 0; __Vi1 < 3; ++__Vi1) {
+    for (int __Vi0 = 0; __Vi0 < 1; ++__Vi0) {
+        for (int __Vi1 = 0; __Vi1 < 5; ++__Vi1) {
             vlSelf->image_window_nm__DOT__pixel_window[__Vi0][__Vi1] = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 3564039770316328354ull);
         }
     }
     vlSelf->image_window_nm__DOT__x_count = VL_SCOPED_RAND_RESET_I(3, __VscopeHash, 2346521641923283049ull);
     vlSelf->image_window_nm__DOT__y_count = VL_SCOPED_RAND_RESET_I(3, __VscopeHash, 10357714469461059136ull);
-    for (int __Vi0 = 0; __Vi0 < 2; ++__Vi0) {
+    for (int __Vi0 = 0; __Vi0 < 1; ++__Vi0) {
         for (int __Vi1 = 0; __Vi1 < 8; ++__Vi1) {
             vlSelf->image_window_nm__DOT__line_buffer[__Vi0][__Vi1] = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 1820908358101739254ull);
         }
     }
-    vlSelf->image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 13761807041654772842ull);
-    vlSelf->image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_previous_rows__DOT__unnamedblk4__DOT__c = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 10222017913723213972ull);
-    vlSelf->image_window_nm__DOT__gen_window_rows__BRA__1__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 16051193943128185306ull);
-    vlSelf->image_window_nm__DOT__gen_window_rows__BRA__1__KET____DOT__gen_previous_rows__DOT__unnamedblk4__DOT__c = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 16549229728044267059ull);
-    vlSelf->image_window_nm__DOT__gen_window_rows__BRA__2__KET____DOT__gen_bottom_row__DOT__unnamedblk1__DOT__c = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 3851285601693963071ull);
-    vlSelf->image_window_nm__DOT__gen_window_rows__BRA__2__KET____DOT__gen_bottom_row__DOT__unnamedblk2__DOT__c = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 8755844813704684387ull);
-    vlSelf->__Vdly__image_window_nm__DOT__x_count = 0;
+    vlSelf->image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk1__DOT__c = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 9429440208982900496ull);
+    vlSelf->image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk2__DOT__c = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 1760715404415034866ull);
     for (int __Vi0 = 0; __Vi0 < 1; ++__Vi0) {
         vlSelf->__VstlTriggered[__Vi0] = 0;
     }

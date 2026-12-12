@@ -77,6 +77,16 @@ module image_window_nm #(
     logic [PIXEL_WIDTH-1:0]
         line_buffer [0:LINE_BUFFER_COUNT-1][0:IMAGE_WIDTH-1];
 
+    logic horizontal_valid;
+    generate
+        if (KERNEL_COLS == 1) begin : gen_horizontal_valid_single
+            assign horizontal_valid = 1'b1;
+        end
+        else begin : gen_horizontal_valid_multiple
+            assign horizontal_valid = (x_count >= FIRST_VALID_X);
+        end
+    endgenerate
+
 
     // ----------------------------------------------------
     // Line buffer updates
@@ -133,7 +143,7 @@ module image_window_nm #(
                 // Bottom row: current input image row.
                 always_ff @(posedge clk or posedge reset) begin
                     if (reset) begin
-                        for (integer c = 0; c < KERNEL_COLS; c++) begin
+                        for (integer c = 0; c < (int'(KERNEL_COLS) -1); c++) begin
                             pixel_window[r][c] <= '0;
                         end
                     end
@@ -157,7 +167,7 @@ module image_window_nm #(
 
                 always_ff @(posedge clk or posedge reset) begin
                     if (reset) begin
-                        for (integer c = 0; c < KERNEL_COLS; c++) begin
+                        for (integer c = 0; c < (int'(KERNEL_COLS) -1); c++) begin
                             pixel_window[r][c] <= '0;
                         end
                     end
@@ -198,12 +208,12 @@ module image_window_nm #(
 
                 // A complete window exists when the current
                 // pixel has enough preceding rows and columns.
-                if ((x_count >= FIRST_VALID_X) &&
-                    (y_count >= FIRST_VALID_Y)) begin
+            if (horizontal_valid &&
+                (y_count >= FIRST_VALID_Y)) begin
 
-                    window_valid <= 1'b1;
+                window_valid <= 1'b1;
 
-                end
+            end
 
                 // Advance image coordinates.
                 if (x_count == LAST_X) begin

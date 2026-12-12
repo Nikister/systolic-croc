@@ -37,7 +37,7 @@ class alignas(VL_CACHE_LINE_BYTES) Vtop VL_NOT_FINAL : public VerilatedModel {
     VL_IN8(&pixel_valid,0,0);
     VL_IN8(&pixel_in,7,0);
     VL_OUT8(&window_valid,0,0);
-    VlUnpacked<VlUnpacked<CData/*7:0*/, 3>, 3> &pixel_window;
+    VlUnpacked<VlUnpacked<CData/*7:0*/, 1>, 5> &pixel_window;
 
     // CELLS
     // Public to allow access to /* verilator public */ items.

@@ -31,9 +31,18 @@ class ImageWindowTester:
             kernel_rows=KERNEL_ROWS,
             kernel_cols=KERNEL_COLS
         )
-
+        self.last_observed_window = None
         self.last_valid_window = None
         self.cycle_number = 0
+
+    def read_window(self):
+        return [
+            [
+                int(self.dut.pixel_window[r][c].value)
+                for c in range(KERNEL_COLS)
+            ]
+            for r in range(KERNEL_ROWS)
+        ]
 
     async def reset(self):
 
@@ -64,7 +73,10 @@ class ImageWindowTester:
                     f"got {actual}"
                 )
 
+        actual_window = self.read_window()
+
         self.reference.reset()
+        self.last_observed_window = actual_window
         self.last_valid_window = None
 
         # Deassert reset on a falling edge.
@@ -100,46 +112,28 @@ class ImageWindowTester:
             f"({self.reference.x}, {self.reference.y})"
         )
 
+        actual_window = self.read_window()
+
+        # Check the contents whenever a complete window exists.
         if expected_valid:
-
-            actual_window = []
-
-            for r in range(KERNEL_ROWS):
-
-                actual_row = []
-
-                for c in range(KERNEL_COLS):
-
-                    value = int(dut.pixel_window[r][c].value)
-                    actual_row.append(value)
-
-                actual_window.append(actual_row)
-
             assert actual_window == expected_window, (
                 f"\nCycle {self.cycle_number}: window mismatch."
                 f"\nExpected: {expected_window}"
                 f"\nActual:   {actual_window}"
             )
 
-            self.last_valid_window = expected_window
-
-        # During an invalid input cycle, the window registers
-        # must hold their previous values.
-        elif not pixel_valid and self.last_valid_window is not None:
-
-            actual_window = [
-                [
-                    int(dut.pixel_window[r][c].value)
-                    for c in range(KERNEL_COLS)
-                ]
-                for r in range(KERNEL_ROWS)
-            ]
-
-            assert actual_window == self.last_valid_window, (
-                f"Cycle {self.cycle_number}: window changed "
+        # When pixel_valid is low, the window registers must
+        # hold their values from the previous clock cycle.
+        if not pixel_valid and self.last_observed_window is not None:
+            assert actual_window == self.last_observed_window, (
+                f"\nCycle {self.cycle_number}: window changed "
                 f"during an invalid input cycle."
+                f"\nPrevious: {self.last_observed_window}"
+                f"\nActual:   {actual_window}"
             )
 
+        # Update the snapshot after EVERY cycle.
+        self.last_observed_window = actual_window
         return expected_valid
 
     async def idle(self, cycles=1):
