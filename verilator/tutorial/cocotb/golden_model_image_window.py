@@ -3,10 +3,8 @@ class ImageWindowReference:
     """
     Golden reference model for a streaming N x M image window.
 
-    Pixels are accepted in raster order:
-        left to right, top to bottom.
-
-    Invalid cycles do not advance the image coordinates.
+    Pixels arrive in raster order, left to right and top to bottom.
+    Invalid cycles do not advance image coordinates.
     """
 
     def __init__(self, image_width, image_height,
@@ -26,14 +24,12 @@ class ImageWindowReference:
 
         self.image_width = image_width
         self.image_height = image_height
-
         self.kernel_rows = kernel_rows
         self.kernel_cols = kernel_cols
 
         self.reset()
 
     def reset(self):
-        """Reset image coordinates and stored image data."""
 
         self.x = 0
         self.y = 0
@@ -46,19 +42,11 @@ class ImageWindowReference:
         self.valid_window_count = 0
 
     def step(self, pixel_valid, pixel_in):
-        """
-        Process one clock cycle.
-
-        Returns:
-            (window_valid, expected_window)
-
-        expected_window is None when no complete window is available.
-        """
 
         if not pixel_valid:
             return False, None
 
-        # Store the newly accepted pixel.
+        # Store the current pixel.
         self.image[self.y][self.x] = pixel_in
 
         window_valid = (
@@ -73,23 +61,17 @@ class ImageWindowReference:
             first_x = self.x - self.kernel_cols + 1
             first_y = self.y - self.kernel_rows + 1
 
-            expected_window = []
-
-            for r in range(self.kernel_rows):
-
-                row = []
-
-                for c in range(self.kernel_cols):
-
-                    row.append(
-                        self.image[first_y + r][first_x + c]
-                    )
-
-                expected_window.append(row)
+            expected_window = [
+                [
+                    self.image[first_y + r][first_x + c]
+                    for c in range(self.kernel_cols)
+                ]
+                for r in range(self.kernel_rows)
+            ]
 
             self.valid_window_count += 1
 
-        # Advance coordinates after accepting the pixel.
+        # Advance image coordinates.
         if self.x == self.image_width - 1:
 
             self.x = 0
