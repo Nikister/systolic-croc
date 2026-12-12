@@ -87,6 +87,16 @@ module image_window_nm #(
         end
     endgenerate
 
+    logic vertical_valid;
+    generate
+        if (KERNEL_ROWS == 1) begin : gen_vertical_valid_single
+            assign vertical_valid = 1'b1;
+        end
+        else begin : gen_vertical_valid_multiple
+            assign vertical_valid = (y_count >= FIRST_VALID_Y);
+        end
+    endgenerate
+
 
     // ----------------------------------------------------
     // Line buffer updates
@@ -143,13 +153,13 @@ module image_window_nm #(
                 // Bottom row: current input image row.
                 always_ff @(posedge clk or posedge reset) begin
                     if (reset) begin
-                        for (integer c = 0; c < (int'(KERNEL_COLS) -1); c++) begin
+                        for (integer c = 0; c < int'(KERNEL_COLS); c++) begin
                             pixel_window[r][c] <= '0;
                         end
                     end
                     else if (pixel_valid) begin
 
-                        for (integer c = 0; c < (int'(KERNEL_COLS) -1); c++) begin
+                        for (integer c = 0; c < (int'(KERNEL_COLS) - 1); c++) begin
                             pixel_window[r][c] <= pixel_window[r][c+1];
                         end
 
@@ -162,18 +172,16 @@ module image_window_nm #(
             else begin : gen_previous_rows
 
                 // Previous image rows: read from line buffers.
-                localparam int unsigned BUFFER_INDEX =
-                    KERNEL_ROWS - 2 - r;
-
+                localparam int unsigned BUFFER_INDEX = KERNEL_ROWS - 2 - r;
                 always_ff @(posedge clk or posedge reset) begin
                     if (reset) begin
-                        for (integer c = 0; c < (int'(KERNEL_COLS) -1); c++) begin
+                        for (integer c = 0; c < int'(KERNEL_COLS); c++) begin
                             pixel_window[r][c] <= '0;
                         end
                     end
                     else if (pixel_valid) begin
 
-                        for (integer c = 0; c < (int'(KERNEL_COLS) -1); c++) begin
+                        for (integer c = 0; c < (int'(KERNEL_COLS) - 1); c++) begin
                             pixel_window[r][c] <= pixel_window[r][c+1];
                         end
 
@@ -182,7 +190,6 @@ module image_window_nm #(
 
                     end
                 end
-
             end
 
         end
@@ -208,8 +215,7 @@ module image_window_nm #(
 
                 // A complete window exists when the current
                 // pixel has enough preceding rows and columns.
-            if (horizontal_valid &&
-                (y_count >= FIRST_VALID_Y)) begin
+            if (horizontal_valid && vertical_valid) begin
 
                 window_valid <= 1'b1;
 

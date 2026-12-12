@@ -121,14 +121,13 @@ bool Vtop___024root___eval_nba(Vtop___024root* vlSelf) {
                     __Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___VdlyDim0__image_window_nm__DOT__pixel_window__v0 = 0;
                     CData/*7:0*/ __Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___VdlyVal__image_window_nm__DOT__pixel_window__v1;
                     __Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___VdlyVal__image_window_nm__DOT__pixel_window__v1 = 0;
-                    if ((1U & (~ (IData)(vlSelfRef.image_window_nm__DOT__reset)))) {
-                        if (vlSelfRef.image_window_nm__DOT__pixel_valid) {
-                            vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk2__DOT__c = 0U;
-                        }
-                    }
+                    CData/*0:0*/ __Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___VdlyDim0__image_window_nm__DOT__pixel_window__v1;
+                    __Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___VdlyDim0__image_window_nm__DOT__pixel_window__v1 = 0;
+                    CData/*7:0*/ __Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___VdlyVal__image_window_nm__DOT__pixel_window__v2;
+                    __Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___VdlyVal__image_window_nm__DOT__pixel_window__v2 = 0;
                     if (vlSelfRef.image_window_nm__DOT__reset) {
                         vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk1__DOT__c = 0U;
-                        while ((1U > vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk1__DOT__c)) {
+                        while (VL_GTS_III(32, 1U, vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk1__DOT__c)) {
                             if (VL_LIKELY(((0U >= (1U 
                                                    & vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk1__DOT__c))))) {
                                 __Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___VdlyDim0__image_window_nm__DOT__pixel_window__v0 
@@ -139,11 +138,29 @@ bool Vtop___024root___eval_nba(Vtop___024root* vlSelf) {
                                 = ((IData)(1U) + vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk1__DOT__c);
                         }
                     } else if (vlSelfRef.image_window_nm__DOT__pixel_valid) {
-                        __Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___VdlyVal__image_window_nm__DOT__pixel_window__v1 
+                        vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk2__DOT__c = 0U;
+                        while (VL_GTS_III(32, 0U, vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk2__DOT__c)) {
+                            if (VL_LIKELY(((0U >= (1U 
+                                                   & vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk2__DOT__c))))) {
+                                __Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___VdlyVal__image_window_nm__DOT__pixel_window__v1 
+                                    = ((0U >= (1U & 
+                                               ((IData)(1U) 
+                                                + vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk2__DOT__c)))
+                                        ? vlSelfRef.image_window_nm__DOT__pixel_window[0U]
+                                       [(1U & ((IData)(1U) 
+                                               + vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk2__DOT__c))]
+                                        : 0U);
+                                __Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___VdlyDim0__image_window_nm__DOT__pixel_window__v1 
+                                    = (1U & vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk2__DOT__c);
+                                vlSelfRef.__VdlyCommitQueueimage_window_nm__DOT__pixel_window.enqueue(__Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___VdlyVal__image_window_nm__DOT__pixel_window__v1, 0U, __Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___VdlyDim0__image_window_nm__DOT__pixel_window__v1);
+                            }
+                            vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk2__DOT__c 
+                                = ((IData)(1U) + vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk2__DOT__c);
+                        }
+                        __Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___VdlyVal__image_window_nm__DOT__pixel_window__v2 
                             = vlSelfRef.image_window_nm__DOT__pixel_in;
-                        vlSelfRef.__VdlyCommitQueueimage_window_nm__DOT__pixel_window.enqueue(__Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___VdlyVal__image_window_nm__DOT__pixel_window__v1, 0U, 0U);
+                        vlSelfRef.__VdlyCommitQueueimage_window_nm__DOT__pixel_window.enqueue(__Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___VdlyVal__image_window_nm__DOT__pixel_window__v2, 0U, 0U);
                     }
-                    vlSelfRef.__VdlyCommitQueueimage_window_nm__DOT__pixel_window.commit(vlSelfRef.image_window_nm__DOT__pixel_window);
                     __Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___Vtableidx1 
                         = (((IData)(vlSelfRef.image_window_nm__DOT__y_count) 
                             << 5U) | (((IData)(vlSelfRef.image_window_nm__DOT__x_count) 
@@ -165,6 +182,7 @@ bool Vtop___024root___eval_nba(Vtop___024root* vlSelf) {
                     vlSelfRef.image_window_nm__DOT__window_valid 
                         = Vtop__ConstPool__TABLE_hefa93a02_0
                         [__Vinline_0__eval_body__nba___Vinline_0__nba_sequent__TOP__0___Vtableidx1];
+                    vlSelfRef.__VdlyCommitQueueimage_window_nm__DOT__pixel_window.commit(vlSelfRef.image_window_nm__DOT__pixel_window);
                     vlSelfRef.pixel_window = vlSelfRef.image_window_nm__DOT__pixel_window;
                     vlSelfRef.window_valid = vlSelfRef.image_window_nm__DOT__window_valid;
                 }

@@ -4,7 +4,7 @@ import random
 
 import cocotb
 from cocotb.clock import Clock
-from cocotb.triggers import FallingEdge, RisingEdge, ReadOnly
+from cocotb.triggers import FallingEdge, RisingEdge, ReadOnly, Timer
 
 from golden_model_image_window import ImageWindowReference
 
@@ -50,10 +50,34 @@ class ImageWindowTester:
 
         # Assert reset on a falling clock edge.
         await FallingEdge(dut.clk)
+    
+        reset_before = int(dut.reset.value)
+ 
+
+        assert reset_before == 0, (
+            f"Reset was already asserted before reset(): {reset_before}"
+        )
 
         dut.reset.value = 1
         dut.pixel_valid.value = 0
         dut.pixel_in.value = 0
+
+        # Allow the asynchronous reset to propagate.
+        await Timer(1, unit="ns")
+
+        # Check whether asynchronous reset cleared the registers
+        # before the next rising clock edge.
+        async_reset_window = self.read_window()
+
+        dut._log.info(
+            f"Window immediately after reset assertion: "
+            f"{async_reset_window}"
+        )
+
+        reset_after = int(dut.reset.value)
+
+
+        assert reset_after == 1, "Reset signal was not asserted!"
 
         await RisingEdge(dut.clk)
         await ReadOnly()

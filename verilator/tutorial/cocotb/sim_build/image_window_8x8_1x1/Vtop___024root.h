@@ -26,6 +26,8 @@ class alignas(VL_CACHE_LINE_BYTES) Vtop___024root final {
     CData/*0:0*/ image_window_nm__DOT__window_valid;
     CData/*2:0*/ image_window_nm__DOT__x_count;
     CData/*2:0*/ image_window_nm__DOT__y_count;
+    CData/*0:0*/ image_window_nm__DOT__horizontal_valid;
+    CData/*0:0*/ image_window_nm__DOT__vertical_valid;
     CData/*0:0*/ __Vtrigprevexpr___TOP__image_window_nm__DOT__clk__0;
     CData/*0:0*/ __Vtrigprevexpr___TOP__image_window_nm__DOT__reset__0;
     IData/*31:0*/ image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_bottom_row__DOT__unnamedblk1__DOT__c;

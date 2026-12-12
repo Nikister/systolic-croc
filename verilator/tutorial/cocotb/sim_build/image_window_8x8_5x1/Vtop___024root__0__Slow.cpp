@@ -63,6 +63,8 @@ VL_ATTR_COLD bool Vtop___024root___eval_stl(Vtop___024root* vlSelf, CData/*0:0*/
                     vlSelfRef.image_window_nm__DOT__pixel_in 
                         = vlSelfRef.pixel_in;
                     vlSelfRef.window_valid = vlSelfRef.image_window_nm__DOT__window_valid;
+                    vlSelfRef.image_window_nm__DOT__vertical_valid 
+                        = (4U <= (IData)(vlSelfRef.image_window_nm__DOT__y_count));
                 }
             }
         }
@@ -232,6 +234,7 @@ VL_ATTR_COLD void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf) {
     }
     vlSelf->image_window_nm__DOT__horizontal_valid = 1U;
     ;
+    vlSelf->image_window_nm__DOT__vertical_valid = VL_SCOPED_RAND_RESET_I(1, __VscopeHash, 6785073294692443983ull);
     vlSelf->image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 13761807041654772842ull);
     vlSelf->image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_previous_rows__DOT__unnamedblk4__DOT__c = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 10222017913723213972ull);
     vlSelf->image_window_nm__DOT__gen_window_rows__BRA__1__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 16051193943128185306ull);

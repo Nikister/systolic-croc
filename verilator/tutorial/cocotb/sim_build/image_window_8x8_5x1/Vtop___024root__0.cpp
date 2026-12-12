@@ -47,6 +47,8 @@ bool Vtop___024root___eval_ico(Vtop___024root* vlSelf, CData/*0:0*/ firstIterati
                     vlSelfRef.image_window_nm__DOT__pixel_in 
                         = vlSelfRef.pixel_in;
                     vlSelfRef.window_valid = vlSelfRef.image_window_nm__DOT__window_valid;
+                    vlSelfRef.image_window_nm__DOT__vertical_valid 
+                        = (4U <= (IData)(vlSelfRef.image_window_nm__DOT__y_count));
                 }
             }
         }
@@ -252,18 +254,13 @@ bool Vtop___024root___trigger_anySet__act(const VlUnpacked<QData/*63:0*/, 1> &in
     return (0U);
 }
 
-extern const VlUnpacked<CData/*2:0*/, 256> Vtop__ConstPool__TABLE_h66a584de_0;
-extern const VlUnpacked<CData/*2:0*/, 256> Vtop__ConstPool__TABLE_h6a55e256_0;
-extern const VlUnpacked<CData/*2:0*/, 256> Vtop__ConstPool__TABLE_h363d83af_0;
-extern const VlUnpacked<CData/*0:0*/, 256> Vtop__ConstPool__TABLE_hd5ddf961_0;
-
 void Vtop___024root___nba_sequent__TOP__0(Vtop___024root* vlSelf) {
     VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___nba_sequent__TOP__0\n"); );
     Vtop__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
     auto& vlSelfRef = std::ref(*vlSelf).get();
     // Locals
-    CData/*7:0*/ __Vtableidx1;
-    __Vtableidx1 = 0;
+    CData/*2:0*/ __Vdly__image_window_nm__DOT__y_count;
+    __Vdly__image_window_nm__DOT__y_count = 0;
     CData/*0:0*/ __VdlyDim0__image_window_nm__DOT__pixel_window__v0;
     __VdlyDim0__image_window_nm__DOT__pixel_window__v0 = 0;
     CData/*7:0*/ __VdlyVal__image_window_nm__DOT__pixel_window__v1;
@@ -307,9 +304,10 @@ void Vtop___024root___nba_sequent__TOP__0(Vtop___024root* vlSelf) {
     // Body
     vlSelfRef.__Vdly__image_window_nm__DOT__x_count 
         = vlSelfRef.image_window_nm__DOT__x_count;
+    __Vdly__image_window_nm__DOT__y_count = vlSelfRef.image_window_nm__DOT__y_count;
     if (vlSelfRef.image_window_nm__DOT__reset) {
         vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__4__KET____DOT__gen_bottom_row__DOT__unnamedblk1__DOT__c = 0U;
-        while (VL_GTS_III(32, 0U, vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__4__KET____DOT__gen_bottom_row__DOT__unnamedblk1__DOT__c)) {
+        while (VL_GTS_III(32, 1U, vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__4__KET____DOT__gen_bottom_row__DOT__unnamedblk1__DOT__c)) {
             if (VL_LIKELY(((0U >= (1U & vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__4__KET____DOT__gen_bottom_row__DOT__unnamedblk1__DOT__c))))) {
                 __VdlyDim0__image_window_nm__DOT__pixel_window__v12 
                     = (1U & vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__4__KET____DOT__gen_bottom_row__DOT__unnamedblk1__DOT__c);
@@ -340,7 +338,7 @@ void Vtop___024root___nba_sequent__TOP__0(Vtop___024root* vlSelf) {
     }
     if (vlSelfRef.image_window_nm__DOT__reset) {
         vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c = 0U;
-        while (VL_GTS_III(32, 0U, vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c)) {
+        while (VL_GTS_III(32, 1U, vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c)) {
             if (VL_LIKELY(((0U >= (1U & vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c))))) {
                 __VdlyDim0__image_window_nm__DOT__pixel_window__v0 
                     = (1U & vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c);
@@ -372,7 +370,7 @@ void Vtop___024root___nba_sequent__TOP__0(Vtop___024root* vlSelf) {
     }
     if (vlSelfRef.image_window_nm__DOT__reset) {
         vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__1__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c = 0U;
-        while (VL_GTS_III(32, 0U, vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__1__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c)) {
+        while (VL_GTS_III(32, 1U, vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__1__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c)) {
             if (VL_LIKELY(((0U >= (1U & vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__1__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c))))) {
                 __VdlyDim0__image_window_nm__DOT__pixel_window__v3 
                     = (1U & vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__1__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c);
@@ -404,7 +402,7 @@ void Vtop___024root___nba_sequent__TOP__0(Vtop___024root* vlSelf) {
     }
     if (vlSelfRef.image_window_nm__DOT__reset) {
         vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__2__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c = 0U;
-        while (VL_GTS_III(32, 0U, vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__2__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c)) {
+        while (VL_GTS_III(32, 1U, vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__2__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c)) {
             if (VL_LIKELY(((0U >= (1U & vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__2__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c))))) {
                 __VdlyDim0__image_window_nm__DOT__pixel_window__v6 
                     = (1U & vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__2__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c);
@@ -436,7 +434,7 @@ void Vtop___024root___nba_sequent__TOP__0(Vtop___024root* vlSelf) {
     }
     if (vlSelfRef.image_window_nm__DOT__reset) {
         vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__3__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c = 0U;
-        while (VL_GTS_III(32, 0U, vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__3__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c)) {
+        while (VL_GTS_III(32, 1U, vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__3__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c)) {
             if (VL_LIKELY(((0U >= (1U & vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__3__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c))))) {
                 __VdlyDim0__image_window_nm__DOT__pixel_window__v9 
                     = (1U & vlSelfRef.image_window_nm__DOT__gen_window_rows__BRA__3__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c);
@@ -466,24 +464,32 @@ void Vtop___024root___nba_sequent__TOP__0(Vtop___024root* vlSelf) {
             [vlSelfRef.image_window_nm__DOT__x_count];
         vlSelfRef.__VdlyCommitQueueimage_window_nm__DOT__pixel_window.enqueue(__VdlyVal__image_window_nm__DOT__pixel_window__v11, 3U, 0U);
     }
-    __Vtableidx1 = (((IData)(vlSelfRef.image_window_nm__DOT__x_count) 
-                     << 5U) | (((IData)(vlSelfRef.image_window_nm__DOT__y_count) 
-                                << 2U) | (((IData)(vlSelfRef.image_window_nm__DOT__pixel_valid) 
-                                           << 1U) | (IData)(vlSelfRef.image_window_nm__DOT__reset))));
-    if ((0U != (1U & Vtop__ConstPool__TABLE_h66a584de_0
-                [__Vtableidx1]))) {
-        vlSelfRef.__Vdly__image_window_nm__DOT__x_count 
-            = Vtop__ConstPool__TABLE_h6a55e256_0[__Vtableidx1];
+    if (vlSelfRef.image_window_nm__DOT__reset) {
+        vlSelfRef.__Vdly__image_window_nm__DOT__x_count = 0U;
+        __Vdly__image_window_nm__DOT__y_count = 0U;
+        vlSelfRef.image_window_nm__DOT__window_valid = 0U;
+    } else {
+        vlSelfRef.image_window_nm__DOT__window_valid = 0U;
+        if (vlSelfRef.image_window_nm__DOT__pixel_valid) {
+            if ((7U == (IData)(vlSelfRef.image_window_nm__DOT__x_count))) {
+                __Vdly__image_window_nm__DOT__y_count 
+                    = ((7U == (IData)(vlSelfRef.image_window_nm__DOT__y_count))
+                        ? 0U : (7U & ((IData)(1U) + (IData)(vlSelfRef.image_window_nm__DOT__y_count))));
+                vlSelfRef.__Vdly__image_window_nm__DOT__x_count = 0U;
+            } else {
+                vlSelfRef.__Vdly__image_window_nm__DOT__x_count 
+                    = (7U & ((IData)(1U) + (IData)(vlSelfRef.image_window_nm__DOT__x_count)));
+            }
+            if (vlSelfRef.image_window_nm__DOT__vertical_valid) {
+                vlSelfRef.image_window_nm__DOT__window_valid = 1U;
+            }
+        }
     }
-    if ((0U != (2U & Vtop__ConstPool__TABLE_h66a584de_0
-                [__Vtableidx1]))) {
-        vlSelfRef.image_window_nm__DOT__y_count = Vtop__ConstPool__TABLE_h363d83af_0
-            [__Vtableidx1];
-    }
-    vlSelfRef.image_window_nm__DOT__window_valid = Vtop__ConstPool__TABLE_hd5ddf961_0
-        [__Vtableidx1];
     vlSelfRef.__VdlyCommitQueueimage_window_nm__DOT__pixel_window.commit(vlSelfRef.image_window_nm__DOT__pixel_window);
+    vlSelfRef.image_window_nm__DOT__y_count = __Vdly__image_window_nm__DOT__y_count;
     vlSelfRef.pixel_window = vlSelfRef.image_window_nm__DOT__pixel_window;
+    vlSelfRef.image_window_nm__DOT__vertical_valid 
+        = (4U <= (IData)(vlSelfRef.image_window_nm__DOT__y_count));
     vlSelfRef.window_valid = vlSelfRef.image_window_nm__DOT__window_valid;
 }
 

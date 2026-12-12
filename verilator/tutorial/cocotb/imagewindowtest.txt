@@ -1,0 +1,371 @@
+Image Window NM Tests - Started: Sat Dec 12 04:17:01 PM CET 2026
+===================================================================
+
+===================================================================
+TEST 1: KERNEL_ROWS=KERNEL_ROWS=1 KERNEL_COLS=KERNEL_COLS=1 
+Command: make -f Makefile.image_window_nm SIM=verilator KERNEL_ROWS=1 KERNEL_COLS=1
+-------------------------------------------------------------------
+rm -f results.xml
+rm -f results.xml
+COCOTB_TEST_MODULES=test_image_window_nm COCOTB_TESTCASE=  COCOTB_TOPLEVEL=image_window_nm TOPLEVEL_LANG=verilog       \
+         sim_build/image_window_8x8_1x1/Vtop     
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/usr/local/lib/python3.12/dist-packages/cocotb/simulator.cpython-312-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.12.12 interpreter at /usr/bin/python3
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1797088621
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /usr/local/lib/python3.12/dist-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Verilator version 5.052 2026-09-05
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test_image_window_nm.test_image_window_nm (1/1)
+     0.00ns INFO     cocotb.image_window_nm             Testing image_window_nm: image=8x8, kernel=1x1, pixel_width=8
+     6.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0]]
+    15.00ns INFO     cocotb.image_window_nm             TEST 1: Gradient image with input gaps
+   830.00ns INFO     cocotb.image_window_nm             TEST 2: All-zero image
+  1500.00ns INFO     cocotb.image_window_nm             TEST 3: All-maximum image
+  2220.00ns INFO     cocotb.image_window_nm             TEST 4: Random image
+  3070.00ns INFO     cocotb.image_window_nm             TEST 5: Reset during image transmission
+  3266.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0]]
+  3275.00ns INFO     cocotb.image_window_nm             Sending a complete image after reset
+  4010.00ns INFO     cocotb.image_window_nm             All image_window_nm tests passed.
+  4010.00ns INFO     cocotb.regression                  test_image_window_nm.test_image_window_nm passed
+  4010.00ns INFO     cocotb.regression                  ***************************************************************************************************
+                                                        ** TEST                                       STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ***************************************************************************************************
+                                                        ** test_image_window_nm.test_image_window_nm   PASS        4010.00           0.02     242447.97  **
+                                                        ***************************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0                            4010.00           0.02     238706.93  **
+                                                        ***************************************************************************************************
+- :0: Verilog $finish
+
+✓ TEST 1 PASSED
+
+
+===================================================================
+TEST 2: KERNEL_ROWS=KERNEL_ROWS=1 KERNEL_COLS=KERNEL_COLS=5 
+Command: make -f Makefile.image_window_nm SIM=verilator KERNEL_ROWS=1 KERNEL_COLS=5
+-------------------------------------------------------------------
+rm -f results.xml
+rm -f results.xml
+COCOTB_TEST_MODULES=test_image_window_nm COCOTB_TESTCASE=  COCOTB_TOPLEVEL=image_window_nm TOPLEVEL_LANG=verilog       \
+         sim_build/image_window_8x8_1x5/Vtop     
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/usr/local/lib/python3.12/dist-packages/cocotb/simulator.cpython-312-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.12.12 interpreter at /usr/bin/python3
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1797088622
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /usr/local/lib/python3.12/dist-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Verilator version 5.052 2026-09-05
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test_image_window_nm.test_image_window_nm (1/1)
+     0.00ns INFO     cocotb.image_window_nm             Testing image_window_nm: image=8x8, kernel=1x5, pixel_width=8
+     6.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0, 0, 0, 0, 0]]
+    15.00ns INFO     cocotb.image_window_nm             TEST 1: Gradient image with input gaps
+   830.00ns INFO     cocotb.image_window_nm             TEST 2: All-zero image
+  1500.00ns INFO     cocotb.image_window_nm             TEST 3: All-maximum image
+  2220.00ns INFO     cocotb.image_window_nm             TEST 4: Random image
+  3070.00ns INFO     cocotb.image_window_nm             TEST 5: Reset during image transmission
+  3266.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0, 0, 0, 0, 0]]
+  3275.00ns INFO     cocotb.image_window_nm             Sending a complete image after reset
+  4010.00ns INFO     cocotb.image_window_nm             All image_window_nm tests passed.
+  4010.00ns INFO     cocotb.regression                  test_image_window_nm.test_image_window_nm passed
+  4010.00ns INFO     cocotb.regression                  ***************************************************************************************************
+                                                        ** TEST                                       STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ***************************************************************************************************
+                                                        ** test_image_window_nm.test_image_window_nm   PASS        4010.00           0.02     180538.89  **
+                                                        ***************************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0                            4010.00           0.02     178306.91  **
+                                                        ***************************************************************************************************
+- :0: Verilog $finish
+
+✓ TEST 2 PASSED
+
+
+===================================================================
+TEST 3: KERNEL_ROWS=KERNEL_ROWS=5 KERNEL_COLS=KERNEL_COLS=1 
+Command: make -f Makefile.image_window_nm SIM=verilator KERNEL_ROWS=5 KERNEL_COLS=1
+-------------------------------------------------------------------
+rm -f results.xml
+rm -f results.xml
+COCOTB_TEST_MODULES=test_image_window_nm COCOTB_TESTCASE=  COCOTB_TOPLEVEL=image_window_nm TOPLEVEL_LANG=verilog       \
+         sim_build/image_window_8x8_5x1/Vtop     
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/usr/local/lib/python3.12/dist-packages/cocotb/simulator.cpython-312-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.12.12 interpreter at /usr/bin/python3
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1797088624
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /usr/local/lib/python3.12/dist-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Verilator version 5.052 2026-09-05
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test_image_window_nm.test_image_window_nm (1/1)
+     0.00ns INFO     cocotb.image_window_nm             Testing image_window_nm: image=8x8, kernel=5x1, pixel_width=8
+     6.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0], [0], [0], [0], [0]]
+    15.00ns INFO     cocotb.image_window_nm             TEST 1: Gradient image with input gaps
+   830.00ns INFO     cocotb.image_window_nm             TEST 2: All-zero image
+  1500.00ns INFO     cocotb.image_window_nm             TEST 3: All-maximum image
+  2220.00ns INFO     cocotb.image_window_nm             TEST 4: Random image
+  3070.00ns INFO     cocotb.image_window_nm             TEST 5: Reset during image transmission
+  3266.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0], [0], [0], [0], [0]]
+  3275.00ns INFO     cocotb.image_window_nm             Sending a complete image after reset
+  4010.00ns INFO     cocotb.image_window_nm             All image_window_nm tests passed.
+  4010.00ns INFO     cocotb.regression                  test_image_window_nm.test_image_window_nm passed
+  4010.00ns INFO     cocotb.regression                  ***************************************************************************************************
+                                                        ** TEST                                       STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ***************************************************************************************************
+                                                        ** test_image_window_nm.test_image_window_nm   PASS        4010.00           0.02     176308.22  **
+                                                        ***************************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0                            4010.00           0.02     174302.23  **
+                                                        ***************************************************************************************************
+- :0: Verilog $finish
+
+✓ TEST 3 PASSED
+
+
+===================================================================
+TEST 4: KERNEL_ROWS=KERNEL_ROWS=3 KERNEL_COLS=KERNEL_COLS=5 
+Command: make -f Makefile.image_window_nm SIM=verilator KERNEL_ROWS=3 KERNEL_COLS=5
+-------------------------------------------------------------------
+rm -f results.xml
+rm -f results.xml
+COCOTB_TEST_MODULES=test_image_window_nm COCOTB_TESTCASE=  COCOTB_TOPLEVEL=image_window_nm TOPLEVEL_LANG=verilog       \
+         sim_build/image_window_8x8_3x5/Vtop     
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/usr/local/lib/python3.12/dist-packages/cocotb/simulator.cpython-312-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.12.12 interpreter at /usr/bin/python3
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1797088625
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /usr/local/lib/python3.12/dist-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Verilator version 5.052 2026-09-05
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test_image_window_nm.test_image_window_nm (1/1)
+     0.00ns INFO     cocotb.image_window_nm             Testing image_window_nm: image=8x8, kernel=3x5, pixel_width=8
+     6.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]
+    15.00ns INFO     cocotb.image_window_nm             TEST 1: Gradient image with input gaps
+   830.00ns INFO     cocotb.image_window_nm             TEST 2: All-zero image
+  1500.00ns INFO     cocotb.image_window_nm             TEST 3: All-maximum image
+  2220.00ns INFO     cocotb.image_window_nm             TEST 4: Random image
+  3070.00ns INFO     cocotb.image_window_nm             TEST 5: Reset during image transmission
+  3266.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]
+  3275.00ns INFO     cocotb.image_window_nm             Sending a complete image after reset
+  4010.00ns INFO     cocotb.image_window_nm             All image_window_nm tests passed.
+  4010.00ns INFO     cocotb.regression                  test_image_window_nm.test_image_window_nm passed
+  4010.00ns INFO     cocotb.regression                  ***************************************************************************************************
+                                                        ** TEST                                       STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ***************************************************************************************************
+                                                        ** test_image_window_nm.test_image_window_nm   PASS        4010.00           0.03     117048.77  **
+                                                        ***************************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0                            4010.00           0.03     116155.76  **
+                                                        ***************************************************************************************************
+- :0: Verilog $finish
+
+✓ TEST 4 PASSED
+
+
+===================================================================
+TEST 5: KERNEL_ROWS=KERNEL_ROWS=5 KERNEL_COLS=KERNEL_COLS=3 
+Command: make -f Makefile.image_window_nm SIM=verilator KERNEL_ROWS=5 KERNEL_COLS=3
+-------------------------------------------------------------------
+rm -f results.xml
+rm -f results.xml
+COCOTB_TEST_MODULES=test_image_window_nm COCOTB_TESTCASE=  COCOTB_TOPLEVEL=image_window_nm TOPLEVEL_LANG=verilog       \
+         sim_build/image_window_8x8_5x3/Vtop     
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/usr/local/lib/python3.12/dist-packages/cocotb/simulator.cpython-312-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.12.12 interpreter at /usr/bin/python3
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1797088626
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /usr/local/lib/python3.12/dist-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Verilator version 5.052 2026-09-05
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test_image_window_nm.test_image_window_nm (1/1)
+     0.00ns INFO     cocotb.image_window_nm             Testing image_window_nm: image=8x8, kernel=5x3, pixel_width=8
+     6.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0]]
+    15.00ns INFO     cocotb.image_window_nm             TEST 1: Gradient image with input gaps
+   830.00ns INFO     cocotb.image_window_nm             TEST 2: All-zero image
+  1500.00ns INFO     cocotb.image_window_nm             TEST 3: All-maximum image
+  2220.00ns INFO     cocotb.image_window_nm             TEST 4: Random image
+  3070.00ns INFO     cocotb.image_window_nm             TEST 5: Reset during image transmission
+  3266.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0]]
+  3275.00ns INFO     cocotb.image_window_nm             Sending a complete image after reset
+  4010.00ns INFO     cocotb.image_window_nm             All image_window_nm tests passed.
+  4010.00ns INFO     cocotb.regression                  test_image_window_nm.test_image_window_nm passed
+  4010.00ns INFO     cocotb.regression                  ***************************************************************************************************
+                                                        ** TEST                                       STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ***************************************************************************************************
+                                                        ** test_image_window_nm.test_image_window_nm   PASS        4010.00           0.04     114256.76  **
+                                                        ***************************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0                            4010.00           0.04     113324.45  **
+                                                        ***************************************************************************************************
+- :0: Verilog $finish
+
+✓ TEST 5 PASSED
+
+
+===================================================================
+TEST 6: KERNEL_ROWS=KERNEL_ROWS=5 KERNEL_COLS=KERNEL_COLS=5 
+Command: make -f Makefile.image_window_nm SIM=verilator KERNEL_ROWS=5 KERNEL_COLS=5
+-------------------------------------------------------------------
+rm -f results.xml
+rm -f results.xml
+COCOTB_TEST_MODULES=test_image_window_nm COCOTB_TESTCASE=  COCOTB_TOPLEVEL=image_window_nm TOPLEVEL_LANG=verilog       \
+         sim_build/image_window_8x8_5x5/Vtop     
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/usr/local/lib/python3.12/dist-packages/cocotb/simulator.cpython-312-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.12.12 interpreter at /usr/bin/python3
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1797088627
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /usr/local/lib/python3.12/dist-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Verilator version 5.052 2026-09-05
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test_image_window_nm.test_image_window_nm (1/1)
+     0.00ns INFO     cocotb.image_window_nm             Testing image_window_nm: image=8x8, kernel=5x5, pixel_width=8
+     6.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]
+    15.00ns INFO     cocotb.image_window_nm             TEST 1: Gradient image with input gaps
+   830.00ns INFO     cocotb.image_window_nm             TEST 2: All-zero image
+  1500.00ns INFO     cocotb.image_window_nm             TEST 3: All-maximum image
+  2220.00ns INFO     cocotb.image_window_nm             TEST 4: Random image
+  3070.00ns INFO     cocotb.image_window_nm             TEST 5: Reset during image transmission
+  3266.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]
+  3275.00ns INFO     cocotb.image_window_nm             Sending a complete image after reset
+  4010.00ns INFO     cocotb.image_window_nm             All image_window_nm tests passed.
+  4010.00ns INFO     cocotb.regression                  test_image_window_nm.test_image_window_nm passed
+  4010.00ns INFO     cocotb.regression                  ***************************************************************************************************
+                                                        ** TEST                                       STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ***************************************************************************************************
+                                                        ** test_image_window_nm.test_image_window_nm   PASS        4010.00           0.05      83541.55  **
+                                                        ***************************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0                            4010.00           0.05      83079.81  **
+                                                        ***************************************************************************************************
+- :0: Verilog $finish
+
+✓ TEST 6 PASSED
+
+
+===================================================================
+TEST 7: KERNEL_ROWS=KERNEL_ROWS=5 KERNEL_COLS=KERNEL_COLS=8 
+Command: make -f Makefile.image_window_nm SIM=verilator KERNEL_ROWS=5 KERNEL_COLS=8
+-------------------------------------------------------------------
+rm -f results.xml
+rm -f results.xml
+COCOTB_TEST_MODULES=test_image_window_nm COCOTB_TESTCASE=  COCOTB_TOPLEVEL=image_window_nm TOPLEVEL_LANG=verilog       \
+         sim_build/image_window_8x8_5x8/Vtop     
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/usr/local/lib/python3.12/dist-packages/cocotb/simulator.cpython-312-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.12.12 interpreter at /usr/bin/python3
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1797088628
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /usr/local/lib/python3.12/dist-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Verilator version 5.052 2026-09-05
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test_image_window_nm.test_image_window_nm (1/1)
+     0.00ns INFO     cocotb.image_window_nm             Testing image_window_nm: image=8x8, kernel=5x8, pixel_width=8
+     6.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0]]
+    15.00ns INFO     cocotb.image_window_nm             TEST 1: Gradient image with input gaps
+   830.00ns INFO     cocotb.image_window_nm             TEST 2: All-zero image
+  1500.00ns INFO     cocotb.image_window_nm             TEST 3: All-maximum image
+  2220.00ns INFO     cocotb.image_window_nm             TEST 4: Random image
+  3070.00ns INFO     cocotb.image_window_nm             TEST 5: Reset during image transmission
+  3266.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0]]
+  3275.00ns INFO     cocotb.image_window_nm             Sending a complete image after reset
+  4010.00ns INFO     cocotb.image_window_nm             All image_window_nm tests passed.
+  4010.00ns INFO     cocotb.regression                  test_image_window_nm.test_image_window_nm passed
+  4010.00ns INFO     cocotb.regression                  ***************************************************************************************************
+                                                        ** TEST                                       STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ***************************************************************************************************
+                                                        ** test_image_window_nm.test_image_window_nm   PASS        4010.00           0.06      62908.07  **
+                                                        ***************************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0                            4010.00           0.06      62637.43  **
+                                                        ***************************************************************************************************
+- :0: Verilog $finish
+
+✓ TEST 7 PASSED
+
+
+===================================================================
+TEST 8: KERNEL_ROWS=IMAGE_WIDTH=32 KERNEL_COLS=IMAGE_HEIGHT=32 IMAGE_WIDTH=KERNEL_ROWS=3 IMAGE_HEIGHT=KERNEL_COLS=3
+Command: make -f Makefile.image_window_nm SIM=verilator IMAGE_WIDTH=32 IMAGE_HEIGHT=32 KERNEL_ROWS=3 KERNEL_COLS=3
+-------------------------------------------------------------------
+rm -f results.xml
+rm -f results.xml
+COCOTB_TEST_MODULES=test_image_window_nm COCOTB_TESTCASE=  COCOTB_TOPLEVEL=image_window_nm TOPLEVEL_LANG=verilog       \
+         sim_build/image_window_32x32_3x3/Vtop     
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/usr/local/lib/python3.12/dist-packages/cocotb/simulator.cpython-312-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.12.12 interpreter at /usr/bin/python3
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1797088629
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /usr/local/lib/python3.12/dist-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Verilator version 5.052 2026-09-05
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test_image_window_nm.test_image_window_nm (1/1)
+     0.00ns INFO     cocotb.image_window_nm             Testing image_window_nm: image=32x32, kernel=3x3, pixel_width=8
+     6.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0, 0, 0], [0, 0, 0], [0, 0, 0]]
+    15.00ns INFO     cocotb.image_window_nm             TEST 1: Gradient image with input gaps
+ 12390.00ns INFO     cocotb.image_window_nm             TEST 2: All-zero image
+ 22660.00ns INFO     cocotb.image_window_nm             TEST 3: All-maximum image
+ 33960.00ns INFO     cocotb.image_window_nm             TEST 4: Random image
+ 46810.00ns INFO     cocotb.image_window_nm             TEST 5: Reset during image transmission
+ 47486.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0, 0, 0], [0, 0, 0], [0, 0, 0]]
+ 47495.00ns INFO     cocotb.image_window_nm             Sending a complete image after reset
+ 59220.00ns INFO     cocotb.image_window_nm             All image_window_nm tests passed.
+ 59220.00ns INFO     cocotb.regression                  test_image_window_nm.test_image_window_nm passed
+ 59220.00ns INFO     cocotb.regression                  ***************************************************************************************************
+                                                        ** TEST                                       STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ***************************************************************************************************
+                                                        ** test_image_window_nm.test_image_window_nm   PASS       59220.00           0.38     157805.89  **
+                                                        ***************************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0                           59220.00           0.38     157690.92  **
+                                                        ***************************************************************************************************
+- :0: Verilog $finish
+
+✓ TEST 8 PASSED
+
+
+===================================================================
+TEST 9: KERNEL_ROWS=IMAGE_WIDTH=16 KERNEL_COLS=IMAGE_HEIGHT=12 IMAGE_WIDTH=KERNEL_ROWS=5 IMAGE_HEIGHT=KERNEL_COLS=3
+Command: make -f Makefile.image_window_nm SIM=verilator IMAGE_WIDTH=16 IMAGE_HEIGHT=12 KERNEL_ROWS=5 KERNEL_COLS=3
+-------------------------------------------------------------------
+rm -f results.xml
+rm -f results.xml
+COCOTB_TEST_MODULES=test_image_window_nm COCOTB_TESTCASE=  COCOTB_TOPLEVEL=image_window_nm TOPLEVEL_LANG=verilog       \
+         sim_build/image_window_16x12_5x3/Vtop     
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/usr/local/lib/python3.12/dist-packages/cocotb/simulator.cpython-312-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.12.12 interpreter at /usr/bin/python3
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1797088631
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /usr/local/lib/python3.12/dist-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Verilator version 5.052 2026-09-05
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test_image_window_nm.test_image_window_nm (1/1)
+     0.00ns INFO     cocotb.image_window_nm             Testing image_window_nm: image=16x12, kernel=5x3, pixel_width=8
+     6.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0]]
+    15.00ns INFO     cocotb.image_window_nm             TEST 1: Gradient image with input gaps
+  2390.00ns INFO     cocotb.image_window_nm             TEST 2: All-zero image
+  4340.00ns INFO     cocotb.image_window_nm             TEST 3: All-maximum image
+  6480.00ns INFO     cocotb.image_window_nm             TEST 4: Random image
+  8930.00ns INFO     cocotb.image_window_nm             TEST 5: Reset during image transmission
+  9286.00ns INFO     cocotb.image_window_nm             Window immediately after reset assertion: [[0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0]]
+  9295.00ns INFO     cocotb.image_window_nm             Sending a complete image after reset
+ 11460.00ns INFO     cocotb.image_window_nm             All image_window_nm tests passed.
+ 11460.00ns INFO     cocotb.regression                  test_image_window_nm.test_image_window_nm passed
+ 11460.00ns INFO     cocotb.regression                  ***************************************************************************************************
+                                                        ** TEST                                       STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ***************************************************************************************************
+                                                        ** test_image_window_nm.test_image_window_nm   PASS       11460.00           0.10     120588.69  **
+                                                        ***************************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0                           11460.00           0.10     120246.50  **
+                                                        ***************************************************************************************************
+- :0: Verilog $finish
+
+✓ TEST 9 PASSED
+
+
+===================================================================
+TEST SUMMARY
+===================================================================
+Total tests: 9
+Passed:      9
+Failed:      0
+===================================================================
+Image Window NM Tests - Completed: Sat Dec 12 04:17:11 PM CET 2026

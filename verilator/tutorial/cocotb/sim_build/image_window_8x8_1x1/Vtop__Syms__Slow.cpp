@@ -25,11 +25,13 @@ extern const VlVarTableEntry Vtop___024root__VpiVarTable0[] = {
 };
 extern const VlVarTableEntry Vtop___024root__VpiVarTable1[] = {
     {"clk", offsetof(Vtop___024root, image_window_nm__DOT__clk), VLVT_UINT8, (VLVD_NODIR|VLVF_PUB_RW|VLVF_CONTINUOUSLY), 0, 0, {0, 0, 0, 0, 0, 0}},
+    {"horizontal_valid", offsetof(Vtop___024root, image_window_nm__DOT__horizontal_valid), VLVT_UINT8, (VLVD_NODIR|VLVF_PUB_RW|VLVF_CONTINUOUSLY), 0, 0, {0, 0, 0, 0, 0, 0}},
     {"line_buffer", offsetof(Vtop___024root, image_window_nm__DOT__line_buffer), VLVT_UINT8, (VLVD_NODIR|VLVF_PUB_RW), 2, 1, {0, 0, 0, 7, 7, 0}},
     {"pixel_in", offsetof(Vtop___024root, image_window_nm__DOT__pixel_in), VLVT_UINT8, (VLVD_NODIR|VLVF_PUB_RW|VLVF_CONTINUOUSLY), 0, 1, {7, 0, 0, 0, 0, 0}},
     {"pixel_valid", offsetof(Vtop___024root, image_window_nm__DOT__pixel_valid), VLVT_UINT8, (VLVD_NODIR|VLVF_PUB_RW|VLVF_CONTINUOUSLY), 0, 0, {0, 0, 0, 0, 0, 0}},
     {"pixel_window", offsetof(Vtop___024root, image_window_nm__DOT__pixel_window), VLVT_UINT8, (VLVD_NODIR|VLVF_PUB_RW), 2, 1, {0, 0, 0, 0, 7, 0}},
     {"reset", offsetof(Vtop___024root, image_window_nm__DOT__reset), VLVT_UINT8, (VLVD_NODIR|VLVF_PUB_RW|VLVF_CONTINUOUSLY), 0, 0, {0, 0, 0, 0, 0, 0}},
+    {"vertical_valid", offsetof(Vtop___024root, image_window_nm__DOT__vertical_valid), VLVT_UINT8, (VLVD_NODIR|VLVF_PUB_RW|VLVF_CONTINUOUSLY), 0, 0, {0, 0, 0, 0, 0, 0}},
     {"window_valid", offsetof(Vtop___024root, image_window_nm__DOT__window_valid), VLVT_UINT8, (VLVD_NODIR|VLVF_PUB_RW), 0, 0, {0, 0, 0, 0, 0, 0}},
     {"x_count", offsetof(Vtop___024root, image_window_nm__DOT__x_count), VLVT_UINT8, (VLVD_NODIR|VLVF_PUB_RW), 0, 1, {2, 0, 0, 0, 0, 0}},
     {"y_count", offsetof(Vtop___024root, image_window_nm__DOT__y_count), VLVT_UINT8, (VLVD_NODIR|VLVF_PUB_RW), 0, 1, {2, 0, 0, 0, 0, 0}},
@@ -60,7 +62,7 @@ Vtop__Syms::Vtop__Syms(VerilatedContext* contextp, const char* namep, Vtop* mode
     , TOP{this, namep}
 {
     // Check resources
-    Verilated::stackCheck(188);
+    Verilated::stackCheck(190);
     // Setup sub module instances
     // Configure time unit / time precision
     _vm_contextp__->timeunit(-9);
@@ -80,7 +82,7 @@ Vtop__Syms::Vtop__Syms(VerilatedContext* contextp, const char* namep, Vtop* mode
     // Setup export functions - final: 1
     // Setup public variables
     __Vscopep_TOP->varsInsertFromTable(Vtop___024root__VpiVarTable0, 6, &(TOP));
-    __Vscopep_image_window_nm->varsInsertFromTable(Vtop___024root__VpiVarTable1, 9, &(TOP));
+    __Vscopep_image_window_nm->varsInsertFromTable(Vtop___024root__VpiVarTable1, 11, &(TOP));
     __Vscopep_image_window_nm->varInsert("FIRST_VALID_X", const_cast<void*>(static_cast<const void*>(&(TOP.image_window_nm__DOT__FIRST_VALID_X))), true, VLVT_UINT8, VLVD_NODIR|VLVF_PUB_RW, 0, 1 ,2,0);
     __Vscopep_image_window_nm->varInsert("FIRST_VALID_Y", const_cast<void*>(static_cast<const void*>(&(TOP.image_window_nm__DOT__FIRST_VALID_Y))), true, VLVT_UINT8, VLVD_NODIR|VLVF_PUB_RW, 0, 1 ,2,0);
     __Vscopep_image_window_nm->varInsert("IMAGE_HEIGHT", const_cast<void*>(static_cast<const void*>(&(TOP.image_window_nm__DOT__IMAGE_HEIGHT))), true, VLVT_UINT32, VLVD_NODIR|VLVF_PUB_RW|VLVF_DPI_CLAY, 0, 1 ,31,0);
