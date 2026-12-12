@@ -149,7 +149,7 @@ module image_window_nm #(
                     end
                     else if (pixel_valid) begin
 
-                        for (integer c = 0; c < KERNEL_COLS-1; c++) begin
+                        for (integer c = 0; c < (int'(KERNEL_COLS) -1); c++) begin
                             pixel_window[r][c] <= pixel_window[r][c+1];
                         end
 
@@ -173,7 +173,7 @@ module image_window_nm #(
                     end
                     else if (pixel_valid) begin
 
-                        for (integer c = 0; c < KERNEL_COLS-1; c++) begin
+                        for (integer c = 0; c < (int'(KERNEL_COLS) -1); c++) begin
                             pixel_window[r][c] <= pixel_window[r][c+1];
                         end
 
