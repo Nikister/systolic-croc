@@ -19,6 +19,11 @@ VL_ATTR_COLD void Vtop___024root___eval_initial(Vtop___024root* vlSelf) {
     VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___eval_initial\n"); );
     Vtop__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
     auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Body
+    {
+        // Inlined CFunc: _eval_initial__TOP
+        vlSelfRef.image_window_nm__DOT__horizontal_valid = 1U;
+    }
 }
 
 #ifdef VL_DEBUG
@@ -225,6 +230,8 @@ VL_ATTR_COLD void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf) {
             vlSelf->image_window_nm__DOT__line_buffer[__Vi0][__Vi1] = VL_SCOPED_RAND_RESET_I(8, __VscopeHash, 1820908358101739254ull);
         }
     }
+    vlSelf->image_window_nm__DOT__horizontal_valid = 1U;
+    ;
     vlSelf->image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 13761807041654772842ull);
     vlSelf->image_window_nm__DOT__gen_window_rows__BRA__0__KET____DOT__gen_previous_rows__DOT__unnamedblk4__DOT__c = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 10222017913723213972ull);
     vlSelf->image_window_nm__DOT__gen_window_rows__BRA__1__KET____DOT__gen_previous_rows__DOT__unnamedblk3__DOT__c = VL_SCOPED_RAND_RESET_I(32, __VscopeHash, 16051193943128185306ull);
