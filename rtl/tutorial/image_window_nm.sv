@@ -34,8 +34,9 @@ module image_window_nm #(
 
     // At least one storage row is declared so that the
     // array remains legal when KERNEL_ROWS == 1.
+
     localparam int unsigned LINE_BUFFER_COUNT =
-        (KERNEL_ROWS > 1) ? KERNEL_ROWS - 1 : 1;
+        (KERNEL_ROWS > 1) ? (KERNEL_ROWS - 1) : 0;
 
     localparam logic [X_COUNT_WIDTH-1:0] LAST_X =
         X_COUNT_WIDTH'(IMAGE_WIDTH - 1);
@@ -74,10 +75,13 @@ module image_window_nm #(
     //
     // ----------------------------------------------------
 
+   /* verilator lint_off UNUSEDSIGNAL */
     logic [PIXEL_WIDTH-1:0]
         line_buffer [0:LINE_BUFFER_COUNT-1][0:IMAGE_WIDTH-1];
+    /* verilator lint_on UNUSEDSIGNAL */
 
     logic horizontal_valid;
+
     generate
         if (KERNEL_COLS == 1) begin : gen_horizontal_valid_single
             assign horizontal_valid = 1'b1;
@@ -108,7 +112,7 @@ module image_window_nm #(
             if (r == 0) begin : gen_first_line_buffer
 
                 always_ff @(posedge clk) begin
-                    if (!reset && pixel_valid) begin
+                    if (pixel_valid) begin
                         line_buffer[r][x_count] <= pixel_in;
                     end
                 end
@@ -117,7 +121,7 @@ module image_window_nm #(
             else begin : gen_remaining_line_buffers
 
                 always_ff @(posedge clk) begin
-                    if (!reset && pixel_valid) begin
+                    if (pixel_valid) begin
                         line_buffer[r][x_count] <=
                             line_buffer[r-1][x_count];
                     end

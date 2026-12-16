@@ -79,7 +79,7 @@ module image_conv_nm #(
         active &&
         !pipeline_reset &&
         pixel_valid &&
-        (input_count < TOTAL_INPUT_PIXELS);
+        (input_count < INPUT_COUNT_WIDTH'(TOTAL_INPUT_PIXELS));
 
     // ------------------------------------------------------------
     // Image transaction control
@@ -116,7 +116,7 @@ module image_conv_nm #(
                 output_count <= output_count + 1'b1;
 
                 // The final result completes the transaction.
-                if (output_count == TOTAL_OUTPUTS - 1) begin
+                if (output_count == OUTPUT_COUNT_WIDTH'(TOTAL_OUTPUTS - 1)) begin
                     active <= 1'b0;
                 end
             end
@@ -188,7 +188,7 @@ end
     assign done =
         active &&
         mac_result_valid &&
-        (output_count == TOTAL_OUTPUTS - 1);
+        (output_count == OUTPUT_COUNT_WIDTH'(TOTAL_OUTPUTS - 1));
 
 
     // ------------------------------------------------------------
