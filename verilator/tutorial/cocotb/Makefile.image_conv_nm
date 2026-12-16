@@ -36,4 +36,10 @@ MODULE = test_image_conv_nm
 COCOTB_TEST_MODULES = $(MODULE)
 
 include $(shell cocotb-config --makefiles)/Makefile.sim
-
+export IMAGE_WIDTH
+export IMAGE_HEIGHT
+export KERNEL_ROWS
+export KERNEL_COLS
+export PIXEL_WIDTH
+export COEFF_WIDTH
+export ACC_WIDTH
