@@ -1,4 +1,3 @@
-
 # test_image_conv_nm.py
 
 import os
@@ -24,6 +23,8 @@ KERNEL_COLS = int(os.getenv("KERNEL_COLS", "3"))
 PIXEL_WIDTH = int(os.getenv("PIXEL_WIDTH", "8"))
 COEFF_WIDTH = int(os.getenv("COEFF_WIDTH", "8"))
 ACC_WIDTH = int(os.getenv("ACC_WIDTH", "32"))
+
+TEST_SUITE = os.getenv("TEST_SUITE", "functional").lower()
 
 TOTAL_INPUT_PIXELS = IMAGE_WIDTH * IMAGE_HEIGHT
 
@@ -320,11 +321,10 @@ def generate_constant_coefficients(value):
 
 
 # ------------------------------------------------------------
-# Main test
+# Functional and control test suites
 # ------------------------------------------------------------
 
-@cocotb.test()
-async def test_image_conv_nm(dut):
+async def run_functional_suite(dut):
 
     cocotb.start_soon(
         Clock(dut.clk, 10, unit="ns").start()
@@ -402,6 +402,47 @@ async def test_image_conv_nm(dut):
         dut._log.info(f"PASS: {name}")
 
     dut._log.info(
-        "All image_conv_nm end-to-end tests passed."
+        "All functional image_conv_nm tests passed."
     )
 
+
+async def run_control_suite(dut):
+
+    cocotb.start_soon(
+        Clock(dut.clk, 10, unit="ns").start()
+    )
+
+    tester = ImageConvTester(dut)
+
+    await tester.reset()
+
+    # Add control-logic scenarios here:
+    # 1. Input gaps (pixel_valid=0 cycles)
+    # 2. Incomplete image (fewer than TOTAL_INPUT_PIXELS; no early done)
+    # 3. Extra input pixels (extra pixel_valid=1 after TOTAL_INPUT_PIXELS ignored)
+    # 4. start while busy (start=1 while active=1 ignored; current tx finishes)
+    # 5. Reset during image transmission (reset=1 mid-stream clears state)
+    # 6. Back-to-back transactions (new tx after previous completes)
+    # 7. Single-cycle done (done asserted once with final valid result)
+    raise NotImplementedError(
+        "Implement control-logic assertions in run_control_suite"
+    )
+
+
+@cocotb.test()
+async def test_image_conv_nm(dut):
+
+    if TEST_SUITE == "functional":
+        await run_functional_suite(dut)
+
+    elif TEST_SUITE == "control":
+        await run_control_suite(dut)
+
+    elif TEST_SUITE == "all":
+        await run_functional_suite(dut)
+        await run_control_suite(dut)
+
+    else:
+        raise ValueError(
+            f"Unknown TEST_SUITE value: {TEST_SUITE}"
+        )
