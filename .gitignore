@@ -92,3 +92,6 @@ __pycache__/
 # internal CI checkout of croc-nonfree
 /nonfree
 .aider*
+# cocotb log files and other extra files
+/verilator/tutorial/cocotb/sim_build
+/verilator/tutorial/cocotb/build/
