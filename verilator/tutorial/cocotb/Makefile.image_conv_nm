@@ -43,3 +43,5 @@ export KERNEL_COLS
 export PIXEL_WIDTH
 export COEFF_WIDTH
 export ACC_WIDTH
+
+SIM_BUILD ?= sim_build/image_conv_$(IMAGE_WIDTH)x$(IMAGE_HEIGHT)_$(KERNEL_ROWS)x$(KERNEL_COLS)_acc$(ACC_WIDTH)
